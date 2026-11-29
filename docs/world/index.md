@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Mon 30 Nov 2026](digests/2026-11-30.md) — Spain's count begins, Victorian Labor is swept out, Ebola deaths pass 6,000
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — US tariffs on 14 economies, inflation hits 4.9%, NSW rail strike from Friday
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — Nato on Russian space nukes, Israel kills Hamas security chief, big four audits rebuked
 - [Tue 24 Nov 2026](digests/2026-11-24.md) — Huang back at Nvidia; Treasury tips 5%-plus jobless rate; Russia warns Estonia
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Mon 16 Nov 2026](digests/2026-11-16.md) — Iran strikes Bahrain again; Houthis press toward Aden; ICJ to rule on Rohingya
 - [Sun 15 Nov 2026](digests/2026-11-15.md) — A copper wire shut US airspace; Washington floats NATO for Ukraine's Donbas
 - [Sat 14 Nov 2026](digests/2026-11-14.md) — Iran strikes at a US radar in Bahrain, Europe gets a seat at Ukraine talks
-- [Fri 13 Nov 2026](digests/2026-11-13.md) — Nvidia's CEO quits, Putin rules out European troops, Democrats take 55 Senate seats
 
-[Archive →](archive.md) · 23 older
+[Archive →](archive.md) · 24 older
