@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Fri 13 Nov 2026](digests/2026-11-13.md) — Carrick and Sage both sacked; Curry out a fortnight; Kane's record 126th cap
 - [Thu 12 Nov 2026](digests/2026-11-12.md) — Pochettino ready for United; Paul George's 36 settles the Tatum-Brown reunion
 - [Wed 11 Nov 2026](digests/2026-11-11.md) — Chelsea Women waste 32 shots in Gothenburg; Carrick's fate goes to Monaco
 - [Tue 10 Nov 2026](digests/2026-11-10.md) — João Pedro's quad injury leaked via Fantasy; Piastri splits from Webber; Reaves 43

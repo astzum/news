@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Mon 30 Nov 2026](digests/2026-11-30.md) — Chelsea lose a third in a row; Timber rescues Arsenal; Antonelli wins in Qatar
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — Arsenal and Man City both held at home in the Champions League; Tatum scores 41
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — Tarkowski's first red in 351 games as Brentford put four past Everton
 - [Tue 24 Nov 2026](digests/2026-11-24.md) — UK gets the 2035 Women's World Cup, Raya avoids surgery, Giddey's 22 assists
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Mon 16 Nov 2026](digests/2026-11-16.md) — Denmark maul Portugal 4–1 with Neto on; Rogers starts in Madrid; Maye hurt in Munich
 - [Sun 15 Nov 2026](digests/2026-11-15.md) — Baltimore's screamer sends Chelsea top of the WSL; Reijnders hat-trick; Spurs win 11th
 - [Sat 14 Nov 2026](digests/2026-11-14.md) — Rogers scores England's opener; Pochettino's United move official; Cunningham 52
-- [Fri 13 Nov 2026](digests/2026-11-13.md) — Carrick and Sage both sacked; Curry out a fortnight; Kane's record 126th cap
 
-[Archive →](archive.md) · 23 older
+[Archive →](archive.md) · 24 older

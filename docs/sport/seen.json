@@ -1,122 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0ldr0d460do",
-      "date": "2026-11-05"
-    },
-    {
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdx35len5ggo",
-      "date": "2026-11-05"
-    },
-    {
-      "url": "https://www.haasf1team.com/news/team-statement-driver-update-0",
-      "date": "2026-11-05"
-    },
-    {
-      "url": "https://www.liverpoolfc.com/news/liverpool-fenerbahce-champions-league-match-report",
-      "date": "2026-11-05"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/nov/03/barcelona-aston-villa-champions-league-match-report",
-      "date": "2026-11-05"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/nov/03/manchester-united-roma-champions-league-match-report",
-      "date": "2026-11-05"
-    },
-    {
-      "url": "https://www.chelseafc.com/en/news/article/vote-xabi-alonso-for-premier-league-manager-of-the-month",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://www.espn.com/nba/recap/_/gameId/401909933",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://www.formula1.com/en/latest/article/f1-champion-alan-jones-passes-away-aged-80.47VhlGhEpLtaMwCOlLAB3Y",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://www.skysports.com/football/rb-leipzig-vs-man-city/report/577666",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://www.skysports.com/football/slavia-prague-vs-arsenal/report/577667",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://www.theguardian.com/football/live/2026/nov/05/crystal-palace-hoffenheim-sparta-prague-bournemouth-sunderland-celtic-europa-league-live",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9e8ll62rp68o",
-      "date": "2026-11-07"
-    },
-    {
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzd66r22j68o",
-      "date": "2026-11-07"
-    },
-    {
-      "url": "https://www.chelseafc.com/en/news/article/chelsea-attacker-called-up-by-england",
-      "date": "2026-11-07"
-    },
-    {
-      "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-sunderland",
-      "date": "2026-11-07"
-    },
-    {
-      "url": "https://www.espn.com/nba/recap/_/gameId/401909937",
-      "date": "2026-11-07"
-    },
-    {
-      "url": "https://www.formula1.com/en/latest/article/fp1-norris-leads-antonelli-and-verstappen-in-opening-sao-paulo-gp-practice-session.3GXL3rAROwHsLxnxn9hReY",
-      "date": "2026-11-07"
-    },
-    {
-      "url": "https://www.formula1.com/en/latest/article/well-try-and-come-back-through-russell-set-for-grid-penalty-at-sao-paulo-grand-prix.6hsUcdvDTFFezGL53SAODZ",
-      "date": "2026-11-07"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/nov/05/europa-league-roundup-sparta-prague-bournemouth-ferencvaros-milanstay-perfect-while-milan-sunderland-dinamo-zagreb",
-      "date": "2026-11-07"
-    },
-    {
-      "url": "https://www.bbc.co.uk/sport/football/articles/c39wz9llg255o",
-      "date": "2026-11-08"
-    },
-    {
-      "url": "https://www.bbc.co.uk/sport/football/articles/crq5nnqn84zyo",
-      "date": "2026-11-08"
-    },
-    {
-      "url": "https://www.chelseafc.com/en/news/article/match-report-chelsea-women-1-1-everton",
-      "date": "2026-11-08"
-    },
-    {
-      "url": "https://www.espn.com/nba/recap/_/gameId/401909288",
-      "date": "2026-11-08"
-    },
-    {
-      "url": "https://www.formula1.com/en/latest/article/fp3-verstappen-fastest-from-antonelli-and-norris-ahead-of-sao-paulo-grand-prix.43ghT9dACzjrhxyjTBgKct",
-      "date": "2026-11-08"
-    },
-    {
-      "url": "https://www.formula1.com/en/latest/article/hamilton-set-to-start-at-back-of-the-grid-after-further-penalty-ahead-of-sao-paulo-grand-prix.5SFs44M6cNSDvUBCWE9FWZ",
-      "date": "2026-11-08"
-    },
-    {
-      "url": "https://www.skysports.com/football/leeds-united-vs-tottenham-hotspur/report/559540",
-      "date": "2026-11-08"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/nov/07/arsenal-hull-premier-league-match-report",
-      "date": "2026-11-08"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/nov/07/nottingham-forest-manchester-city-premier-league-match-report",
-      "date": "2026-11-08"
-    },
-    {
       "url": "https://www.bbc.co.uk/sport/football/articles/c5m2ddz437nzo",
       "date": "2026-11-09"
     },
@@ -527,6 +411,30 @@
     {
       "url": "https://www.nba.com/game/bos-vs-was-0022600053/box-score",
       "date": "2026-11-26"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://www.chelseafc.com/en/news/article/match-report-nottingham-forest-3-2-chelsea",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/antonelli-clarifies-offer-to-hand-russell-qatar-gp-win-as-he-celebrates-unbelievable-pace.2Ucz4CubLoz1Q6DmN4K9sD",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://www.manutd.com/en/news/match-report-united-0-brentford-4-on-28-november",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://www.nba.com/news/emirates-nba-cup-live-updates-november-27",
+      "date": "2026-11-30"
     }
   ]
 }
