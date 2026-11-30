@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Tue 01 Dec 2026](digests/2026-12-01.md) — Structured lattices fall, giant PQC keys beat censors, and nginx throttled by a cgroup
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Malware inside GGUF weights, Hera's crater, and Knuth stops reading errata
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — Nine more OpenAI proofs, Google factors unconditionally, and Lipton calls it pollution
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — Two labs claim VP ≠ VNP; PyTorch's KL divergence is wrong; Stalwart replaces Exchange
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Tue 17 Nov 2026](digests/2026-11-17.md) — Rust's parallel frontend lands on nightly, Hugging Face hands routing to OpenRouter
 - [Mon 16 Nov 2026](digests/2026-11-16.md) — Starship's first upper-stage catch, Vulcan's first total loss, and the FAA's router
 - [Sun 15 Nov 2026](digests/2026-11-15.md) — Project Zero kills patch soak time, Blackwell fingerprints in Chinese models
-- [Sat 14 Nov 2026](digests/2026-11-14.md) — Gödel's workbooks yield 663 theorems, a 145B model on a laptop, RAID inside XFS
 
-[Archive →](archive.md) · 56 older
+[Archive →](archive.md) · 57 older
