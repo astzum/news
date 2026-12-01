@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Sun 15 Nov 2026](digests/2026-11-15.md) — A copper wire shut US airspace; Washington floats NATO for Ukraine's Donbas
 - [Sat 14 Nov 2026](digests/2026-11-14.md) — Iran strikes at a US radar in Bahrain, Europe gets a seat at Ukraine talks
 - [Fri 13 Nov 2026](digests/2026-11-13.md) — Nvidia's CEO quits, Putin rules out European troops, Democrats take 55 Senate seats
 - [Thu 12 Nov 2026](digests/2026-11-12.md) — Abu Dhabi talks yield a prisoner swap, Indonesia's VP quits, record fall in home lending
