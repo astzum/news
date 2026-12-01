@@ -2,62 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://github.com/agentgateway/agentgateway",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://github.com/can1357/oh-my-pi",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://github.com/gastownhall/beads",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://github.com/homeassistant-ai/ha-mcp",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://github.com/longbridge/gpui-kit",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://jmmv.dev/2026/11/zkeys-intro.html",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://research.meta.ai/blog/muse-ember",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-finds-source-of-stars-mysterious-outbursts/",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://shubs.io/unlocking-any-car-from-x-brand-in-most-of-the-world/",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://stspg.io/7yw63xl9ztrv",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://stspg.io/jztczfplj6yb",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://www.infineon.com/press-release/2026/infpr202611-028",
-      "date": "2026-11-10"
-    },
-    {
-      "url": "https://www.nature.com/articles/s41586-026-11233-9",
-      "date": "2026-11-10"
-    },
-    {
       "url": "https://chipsandcheese.com/p/amds-zen-6-family-feeding-the-beast",
       "date": "2026-11-11"
     },
@@ -936,6 +880,58 @@
     {
       "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
       "date": "2026-12-01"
+    },
+    {
+      "url": "https://astral.sh/blog/ty-1.0",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://cirg.org/statements/1/",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/FiloSottile/age/releases/tag/v1.4.0",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/JustVugg/colibri",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/ardia-browser/ardia",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/ddalcu/mlx-serve",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://pulse.climate.copernicus.eu/",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.usb2shell.com/",
+      "date": "2026-12-02"
     }
   ]
 }
