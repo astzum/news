@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Sun 15 Nov 2026](digests/2026-11-15.md) — ARC Raiders passes 17m; some GTA 6 boxes have no code; Pioner shuts down
 - [Sat 14 Nov 2026](digests/2026-11-14.md) — Xbox turns 25 promising Wolfenstein 3; the id devs it cut built their own studio
 - [Fri 13 Nov 2026](digests/2026-11-13.md) — A third of devs laid off in two years; Nintendo pulls 217 repos off GitHub
 - [Thu 12 Nov 2026](digests/2026-11-12.md) — Sony cancels Fairgames, Fortis Games shuts down, and Ocarina of Time sells 5.2m

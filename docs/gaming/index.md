@@ -6,6 +6,7 @@ title: "Gaming"
 
 Releases, reviews and the industry — short on purpose. Newest first.
 
+- [Wed 02 Dec 2026](digests/2026-12-02.md) — Valve cancels February's Next Fest, and layoffs hit EVE Online and Star Wars Eclipse
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Yager files for insolvency, Dawn of War IV reviews well, and GTA 6 tops the album chart
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Rockstar's union vote fails three-to-one, and RuneScape players need new passwords
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — No console price cuts before 2028, and GTA 6 is steadier on Series X than PS5
@@ -19,6 +20,5 @@ Releases, reviews and the industry — short on purpose. Newest first.
 - [Wed 18 Nov 2026](digests/2026-11-18.md) — Sony beats the £2bn PlayStation Store case; Firaxis loses a third of its staff
 - [Tue 17 Nov 2026](digests/2026-11-17.md) — GTA 6's 2022 hacker pleads guilty; Xbox says Helix is a console, not a PC
 - [Mon 16 Nov 2026](digests/2026-11-16.md) — Coffee Stain rescues Chronicles: Medieval; Riot rebuilds League; shooting near inXile
-- [Sun 15 Nov 2026](digests/2026-11-15.md) — ARC Raiders passes 17m; some GTA 6 boxes have no code; Pioner shuts down
 
-[Archive →](archive.md) · 25 older
+[Archive →](archive.md) · 26 older
