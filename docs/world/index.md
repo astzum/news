@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Thu 03 Dec 2026](digests/2026-12-03.md) — PNG rejects Bougainville independence, Russia hits Kyiv embassies, GDP crawls 0.3%
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Eisenkot nears a majority, India votes to expand parliament, 224 die off Mauritania
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — House prices fall fastest in 40 years; India moves to expand its parliament
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Spain's count begins, Victorian Labor is swept out, Ebola deaths pass 6,000
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Thu 19 Nov 2026](digests/2026-11-19.md) — Iran strikes Kuwait and Bahrain; Democrats take the Senate; Israel moves into central Gaza
 - [Wed 18 Nov 2026](digests/2026-11-18.md) — Crimean Bridge section collapses; US loses measles-free status; RBA split six to three
 - [Tue 17 Nov 2026](digests/2026-11-17.md) — Five EU states pick Rwanda for deportations; record drone barrage hits Crimea bridge
-- [Mon 16 Nov 2026](digests/2026-11-16.md) — Iran strikes Bahrain again; Houthis press toward Aden; ICJ to rule on Rohingya
 
-[Archive →](archive.md) · 26 older
+[Archive →](archive.md) · 27 older
