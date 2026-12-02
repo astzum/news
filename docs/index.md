@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Thu 03 Dec 2026](digests/2026-12-03.md) — NSA says move now, Laravel ships a Rust framework, shock waves run backwards
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Amazon ships an open-weights frontier model, a verdict on the lattice attack, 2 °C for 11 days
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Structured lattices fall, giant PQC keys beat censors, and nginx throttled by a cgroup
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Malware inside GGUF weights, Hera's crater, and Knuth stops reading errata
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Thu 19 Nov 2026](digests/2026-11-19.md) — Pre-auth RCE in OpenJDK's Base64 decoder; nginx patches ten flaws at once
 - [Wed 18 Nov 2026](digests/2026-11-18.md) — Optimizely served malware to 178 big brands; Voyager 1 hits one light-day
 - [Tue 17 Nov 2026](digests/2026-11-17.md) — Rust's parallel frontend lands on nightly, Hugging Face hands routing to OpenRouter
-- [Mon 16 Nov 2026](digests/2026-11-16.md) — Starship's first upper-stage catch, Vulcan's first total loss, and the FAA's router
 
-[Archive →](archive.md) · 58 older
+[Archive →](archive.md) · 59 older

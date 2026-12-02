@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Mon 16 Nov 2026](digests/2026-11-16.md) — Starship's first upper-stage catch, Vulcan's first total loss, and the FAA's router
 - [Sun 15 Nov 2026](digests/2026-11-15.md) — Project Zero kills patch soak time, Blackwell fingerprints in Chinese models
 - [Sat 14 Nov 2026](digests/2026-11-14.md) — Gödel's workbooks yield 663 theorems, a 145B model on a laptop, RAID inside XFS
 - [Fri 13 Nov 2026](digests/2026-11-13.md) — Huang out at NVIDIA, Anthropic files to list, and a critical Apache HTTP/2 RCE

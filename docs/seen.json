@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://chipsandcheese.com/p/amds-zen-6-family-feeding-the-beast",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://github.com/addyosmani/agent-skills",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://github.com/bradautomates/claude-video",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://github.com/dashdogy/MFG-Unlocker",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://github.com/tokio-rs/topcoat",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://github.com/we-promise/sure",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://lwn.net/SubscriberLink/1102549/acbc92e00cee3a3f/",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/fossil-co2-emissions-decrease-in-2026/",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://www.cncf.io/announcements/2026/11/10/cloud-native-computing-foundation-announces-kubevirt-graduation/",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://www.servethehome.com/amd-epyc-9006-results-are-here-and-amd-delivers-a-knockout-part-deux/",
-      "date": "2026-11-11"
-    },
-    {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
       "date": "2026-11-12"
     },
@@ -932,6 +880,58 @@
     {
       "url": "https://www.usb2shell.com/",
       "date": "2026-12-02"
+    },
+    {
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/hieunc229/mailflare",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/v2026.49.0",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/we-promise/sure",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11310-z",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "date": "2026-12-03"
     }
   ]
 }
