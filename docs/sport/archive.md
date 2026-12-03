@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Mon 16 Nov 2026](digests/2026-11-16.md) — Denmark maul Portugal 4–1 with Neto on; Rogers starts in Madrid; Maye hurt in Munich
 - [Sun 15 Nov 2026](digests/2026-11-15.md) — Baltimore's screamer sends Chelsea top of the WSL; Reijnders hat-trick; Spurs win 11th
 - [Sat 14 Nov 2026](digests/2026-11-14.md) — Rogers scores England's opener; Pochettino's United move official; Cunningham 52
 - [Fri 13 Nov 2026](digests/2026-11-13.md) — Carrick and Sage both sacked; Curry out a fortnight; Kane's record 126th cap
