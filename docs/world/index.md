@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Fri 04 Dec 2026](digests/2026-12-04.md) — India remakes its parliament, November breaks 2°C, and Sydney bakes at 39.
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — PNG rejects Bougainville independence, Russia hits Kyiv embassies, GDP crawls 0.3%
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Eisenkot nears a majority, India votes to expand parliament, 224 die off Mauritania
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — House prices fall fastest in 40 years; India moves to expand its parliament
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Fri 20 Nov 2026](digests/2026-11-20.md) — ICJ finds Myanmar committed genocide; Shenzhen declaration skips Ukraine; SA towers down
 - [Thu 19 Nov 2026](digests/2026-11-19.md) — Iran strikes Kuwait and Bahrain; Democrats take the Senate; Israel moves into central Gaza
 - [Wed 18 Nov 2026](digests/2026-11-18.md) — Crimean Bridge section collapses; US loses measles-free status; RBA split six to three
-- [Tue 17 Nov 2026](digests/2026-11-17.md) — Five EU states pick Rwanda for deportations; record drone barrage hits Crimea bridge
 
-[Archive →](archive.md) · 27 older
+[Archive →](archive.md) · 28 older
