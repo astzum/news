@@ -6,6 +6,7 @@ title: "Gaming"
 
 Releases, reviews and the industry — short on purpose. Newest first.
 
+- [Fri 04 Dec 2026](digests/2026-12-04.md) — Halo goes to a studio that hasn't shipped a game, and Activision QA win a contract
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — Steam's first November revenue dip, and Take-Two wipes 7,900 GTA 6 port repos
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Valve cancels February's Next Fest, and layoffs hit EVE Online and Star Wars Eclipse
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Yager files for insolvency, Dawn of War IV reviews well, and GTA 6 tops the album chart
@@ -19,6 +20,5 @@ Releases, reviews and the industry — short on purpose. Newest first.
 - [Fri 20 Nov 2026](digests/2026-11-20.md) — Ubisoft founds a genAI subsidiary as it cuts 166 jobs; the Senate takes aim at Roblox
 - [Thu 19 Nov 2026](digests/2026-11-19.md) — GTA 6 lands at 99 with no mixed reviews; console shipments fell 36.5% last quarter
 - [Wed 18 Nov 2026](digests/2026-11-18.md) — Sony beats the £2bn PlayStation Store case; Firaxis loses a third of its staff
-- [Tue 17 Nov 2026](digests/2026-11-17.md) — GTA 6's 2022 hacker pleads guilty; Xbox says Helix is a console, not a PC
 
-[Archive →](archive.md) · 27 older
+[Archive →](archive.md) · 28 older
