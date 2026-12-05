@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Wed 18 Nov 2026](digests/2026-11-18.md) — Crimean Bridge section collapses; US loses measles-free status; RBA split six to three
 - [Tue 17 Nov 2026](digests/2026-11-17.md) — Five EU states pick Rwanda for deportations; record drone barrage hits Crimea bridge
 - [Mon 16 Nov 2026](digests/2026-11-16.md) — Iran strikes Bahrain again; Houthis press toward Aden; ICJ to rule on Rohingya
 - [Sun 15 Nov 2026](digests/2026-11-15.md) — A copper wire shut US airspace; Washington floats NATO for Ukraine's Donbas
