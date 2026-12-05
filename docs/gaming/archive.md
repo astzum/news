@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Wed 18 Nov 2026](digests/2026-11-18.md) — Sony beats the £2bn PlayStation Store case; Firaxis loses a third of its staff
 - [Tue 17 Nov 2026](digests/2026-11-17.md) — GTA 6's 2022 hacker pleads guilty; Xbox says Helix is a console, not a PC
 - [Mon 16 Nov 2026](digests/2026-11-16.md) — Coffee Stain rescues Chronicles: Medieval; Riot rebuilds League; shooting near inXile
 - [Sun 15 Nov 2026](digests/2026-11-15.md) — ARC Raiders passes 17m; some GTA 6 boxes have no code; Pioner shuts down
