@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Sun 06 Dec 2026](digests/2026-12-06.md) — Labs confirm AI found cracks in ECC; Chrome and OpenSSH move; Qwen4 opens
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — WireGuard plans a v2, Gaia drops 400 TB, Europe ships a fully open 9B
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — NSA says move now, Laravel ships a Rust framework, shock waves run backwards
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Amazon ships an open-weights frontier model, a verdict on the lattice attack, 2 °C for 11 days
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Sat 21 Nov 2026](digests/2026-11-21.md) — Navier-Stokes blows up in finite time; two GRH proofs claimed hours apart
 - [Fri 20 Nov 2026](digests/2026-11-20.md) — Pre-auth RCE in Ruby's upcase; PostgreSQL 19 repacks tables without locks
 - [Thu 19 Nov 2026](digests/2026-11-19.md) — Pre-auth RCE in OpenJDK's Base64 decoder; nginx patches ten flaws at once
-- [Wed 18 Nov 2026](digests/2026-11-18.md) — Optimizely served malware to 178 big brands; Voyager 1 hits one light-day
 
-[Archive →](archive.md) · 60 older
+[Archive →](archive.md) · 61 older

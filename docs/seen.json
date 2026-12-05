@@ -2,102 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://doug.sh/posts/gpu-bars-behind-a-pcie-switch/",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://github.com/ashhart/TensorFold",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://github.com/henrygd/beszel",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://github.com/openai/codex-security",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://github.com/opensandbox-group/OpenSandbox",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://github.com/pingdotgg/t3code",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://httpd.apache.org/security/vulnerabilities_24.html",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://ipo.anthropic.com/us/",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://www.curtin.edu.au/news/media-release/researchers-discover-rare-star-system-that-emits-radio-signals-every-eight-minutes/",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://brave.com/blog/search-api-agentic-payments/",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://climateactiontracker.org/publications/warming-projections-global-update-2026/",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://gf.com/news-and-events/news/globalfoundries-breaks-ground-on-first-new-semiconductor-fab-under-landmark-us-japan-initiative/",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://github.com/alibaba/open-code-review",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://github.com/tailscale/tailcat",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://marc.info/?l=linux-xfs&m=179457402052262&w=2",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://scottjg.com/posts/2026-11-11-reverse-engineering-my-coway-air-purifier-to-ditch-the-cloud/",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
-      "date": "2026-11-14"
-    },
-    {
       "url": "https://blog.cloudflare.com/kitesurf-open-source/",
       "date": "2026-11-15"
     },
@@ -920,6 +824,58 @@
     {
       "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/magnitudedev/magnitude",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/p-e-w/heretic",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/pydantic/monty",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/stablyai/orca",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://ziglang.org/devlog/2026/#2026-12-04",
+      "date": "2026-12-06"
     }
   ]
 }

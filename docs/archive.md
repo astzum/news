@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Wed 18 Nov 2026](digests/2026-11-18.md) — Optimizely served malware to 178 big brands; Voyager 1 hits one light-day
 - [Tue 17 Nov 2026](digests/2026-11-17.md) — Rust's parallel frontend lands on nightly, Hugging Face hands routing to OpenRouter
 - [Mon 16 Nov 2026](digests/2026-11-16.md) — Starship's first upper-stage catch, Vulcan's first total loss, and the FAA's router
 - [Sun 15 Nov 2026](digests/2026-11-15.md) — Project Zero kills patch soak time, Blackwell fingerprints in Chinese models
