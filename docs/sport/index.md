@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Sun 06 Dec 2026](digests/2026-12-06.md) — Chelsea 3-0 Liverpool, and a fan blockade pushed Man Utd's kick-off back 95 minutes
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — Colwill and Estevao score in stoppage time to beat Palace; Arsenal draw a third time
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Chelsea's injured all stay out for Palace; Wilcox gone at United; Silver eyes shorter games
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Chelsea's board back Alonso; City put five decisions in writing; Watson's season over
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Fri 20 Nov 2026](digests/2026-11-20.md) — Buurman's 87th-minute winner sinks PSG; the 3–13 Jazz end the Lakers' nine-game run
 - [Thu 19 Nov 2026](digests/2026-11-19.md) — Haaland's 96th-minute penalty dumps Denmark out; Grimes 47 as the Lakers win a ninth straight
 - [Wed 18 Nov 2026](digests/2026-11-18.md) — Estêvão scores in Brazil's 7–0; Klopp's Germany rout the Dutch 5–0; Scotland shipped four
-- [Tue 17 Nov 2026](digests/2026-11-17.md) — Rogers plays 90 as England win 3–2 in Madrid; 49ers shoot out 46–40; Bucks 1–13
 
-[Archive →](archive.md) · 27 older
+[Archive →](archive.md) · 28 older
