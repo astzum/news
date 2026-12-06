@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Mon 07 Dec 2026](digests/2026-12-07.md) — OpenSSH and Minisign ship post-quantum signatures; Intel marks an HT bug No Fix
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Labs confirm AI found cracks in ECC; Chrome and OpenSSH move; Qwen4 opens
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — WireGuard plans a v2, Gaia drops 400 TB, Europe ships a fully open 9B
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — NSA says move now, Laravel ships a Rust framework, shock waves run backwards
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Sun 22 Nov 2026](digests/2026-11-22.md) — Lean community certifies the Riemann Hypothesis proof; a GPGME double free
 - [Sat 21 Nov 2026](digests/2026-11-21.md) — Navier-Stokes blows up in finite time; two GRH proofs claimed hours apart
 - [Fri 20 Nov 2026](digests/2026-11-20.md) — Pre-auth RCE in Ruby's upcase; PostgreSQL 19 repacks tables without locks
-- [Thu 19 Nov 2026](digests/2026-11-19.md) — Pre-auth RCE in OpenJDK's Base64 decoder; nginx patches ten flaws at once
 
-[Archive →](archive.md) · 61 older
+[Archive →](archive.md) · 62 older

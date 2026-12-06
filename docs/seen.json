@@ -2,54 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://blog.cloudflare.com/kitesurf-open-source/",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://doi.org/10.1126/science.adw7770",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://github.com/Tencent/LoopForge",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://github.com/backnotprop/plannotator",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://github.com/ggml-org/ggml/releases/tag/v1.0.0",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://github.com/jamiepine/voicebox",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://github.com/orailnoor/cross-platform-llm-client",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://github.com/ranxianglei/billion-context",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://huggingface.co/Zyphra/ZONOS3-Mini",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://projectzero.google/2026/11/disclosure-policy.html",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://unemploymentlabs.com/checkpoint-forensics",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://www.trendforce.com/presscenter/news/20261111-13303.html",
-      "date": "2026-11-15"
-    },
-    {
       "url": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
       "date": "2026-11-16"
     },
@@ -876,6 +828,58 @@
     {
       "url": "https://ziglang.org/devlog/2026/#2026-12-04",
       "date": "2026-12-06"
+    },
+    {
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://edc.intel.com/content/www/us/en/design/products/platforms/details/raptor-lake-s/13th-generation-core-processor-specification-update/errata-details/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/Niko1221/Strata",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/jundot/omlx",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/skyhook-io/radar",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://github.com/tailscale/tailcat",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11329-2",
+      "date": "2026-12-07"
     }
   ]
 }
