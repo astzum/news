@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Thu 19 Nov 2026](digests/2026-11-19.md) — Iran strikes Kuwait and Bahrain; Democrats take the Senate; Israel moves into central Gaza
 - [Wed 18 Nov 2026](digests/2026-11-18.md) — Crimean Bridge section collapses; US loses measles-free status; RBA split six to three
 - [Tue 17 Nov 2026](digests/2026-11-17.md) — Five EU states pick Rwanda for deportations; record drone barrage hits Crimea bridge
 - [Mon 16 Nov 2026](digests/2026-11-16.md) — Iran strikes Bahrain again; Houthis press toward Aden; ICJ to rule on Rohingya
