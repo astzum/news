@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://www.chelseafc.com/en/news/article/sonia-bompastor-provides-injury-update-on-kadeisha-buchanan-and-melvine",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://www.espn.com/nba/recap?gameId=401909297",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://www.espn.com/nba/recap?gameId=401909302",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/nov/13/nations-league-germany-set-up-netherlands-clash-serbia-greece",
-      "date": "2026-11-15"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/nov/14/chelsea-manchester-city-womens-super-league-match-report",
-      "date": "2026-11-15"
-    },
-    {
       "url": "https://www.chelseafc.com/en/news/article/internationals-neto-and-estevao-feature-while-ezenwata-scores-for-young",
       "date": "2026-11-16"
     },
@@ -379,6 +359,30 @@
     {
       "url": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q",
       "date": "2026-12-06"
+    },
+    {
+      "url": "https://www.bbc.com/sport/football/articles/c94gndrd8dmzo",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.bbc.com/sport/formula1/articles/cwzr5054zd7xo",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.espn.com/nba/recap?gameId=401909452",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
+      "date": "2026-12-07"
     }
   ]
 }

@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Wed 18 Nov 2026](digests/2026-11-18.md) — Estêvão scores in Brazil's 7–0; Klopp's Germany rout the Dutch 5–0; Scotland shipped four
 - [Tue 17 Nov 2026](digests/2026-11-17.md) — Rogers plays 90 as England win 3–2 in Madrid; 49ers shoot out 46–40; Bucks 1–13
 - [Mon 16 Nov 2026](digests/2026-11-16.md) — Denmark maul Portugal 4–1 with Neto on; Rogers starts in Madrid; Maye hurt in Munich
 - [Sun 15 Nov 2026](digests/2026-11-15.md) — Baltimore's screamer sends Chelsea top of the WSL; Reijnders hat-trick; Spurs win 11th
