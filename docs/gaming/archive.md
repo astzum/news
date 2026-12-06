@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Thu 19 Nov 2026](digests/2026-11-19.md) — GTA 6 lands at 99 with no mixed reviews; console shipments fell 36.5% last quarter
 - [Wed 18 Nov 2026](digests/2026-11-18.md) — Sony beats the £2bn PlayStation Store case; Firaxis loses a third of its staff
 - [Tue 17 Nov 2026](digests/2026-11-17.md) — GTA 6's 2022 hacker pleads guilty; Xbox says Helix is a console, not a PC
 - [Mon 16 Nov 2026](digests/2026-11-16.md) — Coffee Stain rescues Chronicles: Medieval; Riot rebuilds League; shooting near inXile
