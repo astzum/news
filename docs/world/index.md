@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Tue 08 Dec 2026](digests/2026-12-08.md) — Eisenkot short of votes, record arms revenues, Treasury sees jobless at 5.25%
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — Netanyahu's exit goes to a Knesset vote, Houthis hit Riyadh, China's orbital test
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Gulf war widens, an Australian killed in Pakistan, Israel's coalition deadline hits
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — India remakes its parliament, November breaks 2°C, and Sydney bakes at 39.
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Mon 23 Nov 2026](digests/2026-11-23.md) — COP31 ends with no deal; EU-Indonesia trade pact signed; 36 missing in Jakarta fire
 - [Sun 22 Nov 2026](digests/2026-11-22.md) — Tankers hit in Hormuz; COP31 deadlocked past deadline; UN autonomous weapons talks fail
 - [Sat 21 Nov 2026](digests/2026-11-21.md) — Russian missile lands in Poland; UK and EU sign post-Brexit deal; AI stocks slide
-- [Fri 20 Nov 2026](digests/2026-11-20.md) — ICJ finds Myanmar committed genocide; Shenzhen declaration skips Ukraine; SA towers down
 
-[Archive →](archive.md) · 30 older
+[Archive →](archive.md) · 31 older
