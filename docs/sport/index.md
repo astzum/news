@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Tue 08 Dec 2026](digests/2026-12-08.md) — Chelsea draw Man Utd in the FA Cup; Bezos consortium cleared for 38% of Liverpool
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — Verstappen wins the finale; a Norris penalty costs McLaren third by a single point
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Chelsea 3-0 Liverpool, and a fan blockade pushed Man Utd's kick-off back 95 minutes
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — Colwill and Estevao score in stoppage time to beat Palace; Arsenal draw a third time
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Sun 22 Nov 2026](digests/2026-11-22.md) — Leeds hammer Chelsea 4-1, Arsenal draw at Newcastle, Verstappen inherits Vegas pole
 - [Sat 21 Nov 2026](digests/2026-11-21.md) — Alonso rules three out for Leeds, Brady eyes a Chelsea stake, FIA signs off V8s for 2030
 - [Fri 20 Nov 2026](digests/2026-11-20.md) — Buurman's 87th-minute winner sinks PSG; the 3–13 Jazz end the Lakers' nine-game run
-- [Thu 19 Nov 2026](digests/2026-11-19.md) — Haaland's 96th-minute penalty dumps Denmark out; Grimes 47 as the Lakers win a ninth straight
 
-[Archive →](archive.md) · 29 older
+[Archive →](archive.md) · 30 older
