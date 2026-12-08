@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://bruceroettgers.eu/blog/protomaps/",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://forum.torproject.org/t/security-release-0-4-9-17/22454",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://github.com/QwenLM/qwen-code",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://github.com/SunshineStream/Sunshine",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://github.com/anthropics/skills",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://github.com/getarcaneapp/arcane",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://huggingface.co/blog/openrouter",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://iter.ca/post/ubo-uxss/",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://www.phoronix.com/review/mrdimm-8800-12800-amd-epyc",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
-      "date": "2026-11-17"
-    },
-    {
       "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
       "date": "2026-11-18"
     },
@@ -880,6 +828,58 @@
     {
       "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
       "date": "2026-12-08"
+    },
+    {
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/GopeedLab/gopeed",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Infisical/infisical",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/incoai/splash",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/jackwener/OpenCLI",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.truenas.com/blog/truenas-27-make-your-storage-do-more/",
+      "date": "2026-12-09"
     }
   ]
 }
