@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Sat 21 Nov 2026](digests/2026-11-21.md) — Alonso rules three out for Leeds, Brady eyes a Chelsea stake, FIA signs off V8s for 2030
 - [Fri 20 Nov 2026](digests/2026-11-20.md) — Buurman's 87th-minute winner sinks PSG; the 3–13 Jazz end the Lakers' nine-game run
 - [Thu 19 Nov 2026](digests/2026-11-19.md) — Haaland's 96th-minute penalty dumps Denmark out; Grimes 47 as the Lakers win a ninth straight
 - [Wed 18 Nov 2026](digests/2026-11-18.md) — Estêvão scores in Brazil's 7–0; Klopp's Germany rout the Dutch 5–0; Scotland shipped four
