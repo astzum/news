@@ -6,6 +6,7 @@ title: "Gaming"
 
 Releases, reviews and the industry — short on purpose. Newest first.
 
+- [Thu 10 Dec 2026](digests/2026-12-10.md) — PIF moves to fold EA into Savvy, and 200-plus studios have shut in four years
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — Sony sets a hard disc deadline, and Bonfire dies eleven days after launch
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — Sony's own store is out of new PS5s, and Tim Sweeney says Epic is all in on AI
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — GTA 6 cut PlayStation's other games by 38%, and Twitch hires Discord's chairman
@@ -19,6 +20,5 @@ Releases, reviews and the industry — short on purpose. Newest first.
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — GTA 6 is PlayStation's biggest launch ever; ex-Respawn studio Gravity Well goes dark
 - [Tue 24 Nov 2026](digests/2026-11-24.md) — Epic cuts Blueprints from UE6 and bets AI will port your game; GTA 6's 2022 hacker walks
 - [Mon 23 Nov 2026](digests/2026-11-23.md) — Nicalis strips AI music from Binding of Isaac; GTA 6 ate a quarter of Comcast's network
-- [Sun 22 Nov 2026](digests/2026-11-22.md) — GTA 6 filled 61% of active US PS5s on day one; Ubisoft cuts 166 more jobs
 
-[Archive →](archive.md) · 32 older
+[Archive →](archive.md) · 33 older

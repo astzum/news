@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Sun 22 Nov 2026](digests/2026-11-22.md) — GTA 6 filled 61% of active US PS5s on day one; Ubisoft cuts 166 more jobs
 - [Sat 21 Nov 2026](digests/2026-11-21.md) — GTA 6 took $3.79bn on day one; Valve closes the Steam Machine 2TB waitlist
 - [Fri 20 Nov 2026](digests/2026-11-20.md) — Ubisoft founds a genAI subsidiary as it cuts 166 jobs; the Senate takes aim at Roblox
 - [Thu 19 Nov 2026](digests/2026-11-19.md) — GTA 6 lands at 99 with no mixed reviews; console shipments fell 36.5% last quarter
