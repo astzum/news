@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Thu 10 Dec 2026](digests/2026-12-10.md) — Fed hikes rates, Israel votes on Netanyahu's successor, TikTok fined in Australia
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — AfD takes a German state, Pentagon drafts Ukraine cutoff, Woolworths offline again
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — Eisenkot short of votes, record arms revenues, Treasury sees jobless at 5.25%
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — Netanyahu's exit goes to a Knesset vote, Houthis hit Riyadh, China's orbital test
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — Nato on Russian space nukes, Israel kills Hamas security chief, big four audits rebuked
 - [Tue 24 Nov 2026](digests/2026-11-24.md) — Huang back at Nvidia; Treasury tips 5%-plus jobless rate; Russia warns Estonia
 - [Mon 23 Nov 2026](digests/2026-11-23.md) — COP31 ends with no deal; EU-Indonesia trade pact signed; 36 missing in Jakarta fire
-- [Sun 22 Nov 2026](digests/2026-11-22.md) — Tankers hit in Hormuz; COP31 deadlocked past deadline; UN autonomous weapons talks fail
 
-[Archive →](archive.md) · 32 older
+[Archive →](archive.md) · 33 older
