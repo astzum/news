@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Thu 10 Dec 2026](digests/2026-12-10.md) — Open-IOV runs stock NVIDIA drivers in VMs; Kimi K3.1 Pro matches June's closed frontier
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — HashiCorp's build systems were breached; a 2017 kernel bug lets any user steal TCP ports
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — TeamViewer ships a CVSS 10.0 fix; hex.pm's attacker was a researcher's AI agent
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — OpenSSH and Minisign ship post-quantum signatures; Intel marks an HT bug No Fix
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — Two labs claim VP ≠ VNP; PyTorch's KL divergence is wrong; Stalwart replaces Exchange
 - [Tue 24 Nov 2026](digests/2026-11-24.md) — Huang is back at Nvidia; GLM-5.4 loops its layers; Ladybird ships an alpha
 - [Mon 23 Nov 2026](digests/2026-11-23.md) — Canary prompts catch three breached inference providers; BepiColombo makes orbit
-- [Sun 22 Nov 2026](digests/2026-11-22.md) — Lean community certifies the Riemann Hypothesis proof; a GPGME double free
 
-[Archive →](archive.md) · 64 older
+[Archive →](archive.md) · 65 older

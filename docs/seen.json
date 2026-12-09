@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://developers.openai.com/api/docs/models",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://github.com/google-research/paper-orchestra",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://github.com/martin-olivier/airgorah",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://puri.sm/posts/purism-launches-librem-5-v2-a-risc-v-phone-to-empower-people/",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://www.solidjs.com/blog/solid-2-0-the-long-hold/",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
-      "date": "2026-11-18"
-    },
-    {
       "url": "https://arxiv.org/abs/2611.08977",
       "date": "2026-11-19"
     },
@@ -880,6 +828,54 @@
     {
       "url": "https://www.truenas.com/blog/truenas-27-make-your-storage-do-more/",
       "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/EpicGames/lore",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/croffasia/itsaplan",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/mksglu/context-mode",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/47150",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://neovim.io/news/release-0.13/",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://vgpu.io/blog/open-iov-vgsp/",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://weightspacelabs.ai/theta/",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://www.honeycomb.io/blog/incident-report-ingestion-outage",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+      "date": "2026-12-10"
     }
   ]
 }
