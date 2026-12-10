@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Mon 23 Nov 2026](digests/2026-11-23.md) — COP31 ends with no deal; EU-Indonesia trade pact signed; 36 missing in Jakarta fire
 - [Sun 22 Nov 2026](digests/2026-11-22.md) — Tankers hit in Hormuz; COP31 deadlocked past deadline; UN autonomous weapons talks fail
 - [Sat 21 Nov 2026](digests/2026-11-21.md) — Russian missile lands in Poland; UK and EU sign post-Brexit deal; AI stocks slide
 - [Fri 20 Nov 2026](digests/2026-11-20.md) — ICJ finds Myanmar committed genocide; Shenzhen declaration skips Ukraine; SA towers down
