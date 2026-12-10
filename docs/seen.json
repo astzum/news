@@ -2,50 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://arxiv.org/abs/2611.08977",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://calif.io/java4shell/",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://github.com/NVIDIA/SkillSpector",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://github.com/blader/humanizer",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://redict.io/posts/2026-11-17-redict-deprecated/",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://social.anoxinon.de/@codebergstatus/117636437840688845",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
-      "date": "2026-11-19"
-    },
-    {
       "url": "https://doi.org/10.1126/sciadv.aee0802",
       "date": "2026-11-20"
     },
@@ -876,6 +832,58 @@
     {
       "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
       "date": "2026-12-10"
+    },
+    {
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/LootJunkieAzza/NVForever",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/astral-sh/ty",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/laravel/rust",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://github.com/thesysdev/openui",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.phoronix.com/review/amd-epyc-venice-1p",
+      "date": "2026-12-11"
     }
   ]
 }

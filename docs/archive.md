@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Mon 23 Nov 2026](digests/2026-11-23.md) — Canary prompts catch three breached inference providers; BepiColombo makes orbit
 - [Sun 22 Nov 2026](digests/2026-11-22.md) — Lean community certifies the Riemann Hypothesis proof; a GPGME double free
 - [Sat 21 Nov 2026](digests/2026-11-21.md) — Navier-Stokes blows up in finite time; two GRH proofs claimed hours apart
 - [Fri 20 Nov 2026](digests/2026-11-20.md) — Pre-auth RCE in Ruby's upcase; PostgreSQL 19 repacks tables without locks
