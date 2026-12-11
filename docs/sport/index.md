@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Sat 12 Dec 2026](digests/2026-12-12.md) — Alonso talks to Palmer and Rogers; nine English clubs, no European wins; V8s back
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — Mourinho's Madrid rout Arsenal, Porto win at Anfield; no English win in matchday six
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Raphinha sinks City, Villa and United held late; Eriksen retires at 34
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — Curry's 47 and Barnes's 54 on a quiet night; Rice ties himself to Arsenal to 2031
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — Arsenal and Man City both held at home in the Champions League; Tatum scores 41
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — Tarkowski's first red in 351 games as Brentford put four past Everton
 - [Tue 24 Nov 2026](digests/2026-11-24.md) — UK gets the 2035 Women's World Cup, Raya avoids surgery, Giddey's 22 assists
-- [Mon 23 Nov 2026](digests/2026-11-23.md) — Liverpool 4-0 United on Pochettino's debut, Hull shock Brighton, Verstappen wins Vegas
 
-[Archive →](archive.md) · 33 older
+[Archive →](archive.md) · 34 older
