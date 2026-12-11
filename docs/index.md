@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Sat 12 Dec 2026](digests/2026-12-12.md) — GitLab ships a hidden agent instruction block on every instance; GPT-6.3 Astra lands
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — orjson has unpatched RCE bugs and no maintainer; 1.1.1.1 leaves Belgium on 2 January
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Open-IOV runs stock NVIDIA drivers in VMs; Kimi K3.1 Pro matches June's closed frontier
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — HashiCorp's build systems were breached; a 2017 kernel bug lets any user steal TCP ports
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Malware inside GGUF weights, Hera's crater, and Knuth stops reading errata
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — Nine more OpenAI proofs, Google factors unconditionally, and Lipton calls it pollution
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — Two labs claim VP ≠ VNP; PyTorch's KL divergence is wrong; Stalwart replaces Exchange
-- [Tue 24 Nov 2026](digests/2026-11-24.md) — Huang is back at Nvidia; GLM-5.4 loops its layers; Ladybird ships an alpha
 
-[Archive →](archive.md) · 66 older
+[Archive →](archive.md) · 67 older

@@ -2,54 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://doi.org/10.1126/sciadv.aee0802",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://github.com/ViceVerse-cz/Serein",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://github.com/rustfs/rustfs",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://github.com/valkey-io/valkey/releases/tag/9.2.0",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://lists.debian.org/debian-devel-announce/2026/11/msg00001.html",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://verialabs.com/ruby2shell/",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://www.php.net/releases/8.6/en.php",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://www.servethehome.com/november-2026-top500-new-systems-analysis/",
-      "date": "2026-11-20"
-    },
-    {
       "url": "https://architectlabs.com/blog/frostbite",
       "date": "2026-11-21"
     },
@@ -884,6 +836,58 @@
     {
       "url": "https://www.phoronix.com/review/amd-epyc-venice-1p",
       "date": "2026-12-11"
+    },
+    {
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-026-11386-7",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/langbot-app/LangBot",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/noctalia-dev/umbriel",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/unslothai/unsloth",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/xtool-org/xtool",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/zed-industries/gpui",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/",
+      "date": "2026-12-12"
     }
   ]
 }

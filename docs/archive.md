@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Tue 24 Nov 2026](digests/2026-11-24.md) — Huang is back at Nvidia; GLM-5.4 loops its layers; Ladybird ships an alpha
 - [Mon 23 Nov 2026](digests/2026-11-23.md) — Canary prompts catch three breached inference providers; BepiColombo makes orbit
 - [Sun 22 Nov 2026](digests/2026-11-22.md) — Lean community certifies the Riemann Hypothesis proof; a GPGME double free
 - [Sat 21 Nov 2026](digests/2026-11-21.md) — Navier-Stokes blows up in finite time; two GRH proofs claimed hours apart
