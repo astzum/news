@@ -6,6 +6,7 @@ title: "Gaming"
 
 Releases, reviews and the industry — short on purpose. Newest first.
 
+- [Sat 12 Dec 2026](digests/2026-12-12.md) — GTA 6 takes eight awards, and an Xbox boycott call from the Game Awards stage
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — Valve's Steam cut heads to a jury, and Tencent buys deeper into Assassin's Creed
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — PIF moves to fold EA into Savvy, and 200-plus studios have shut in four years
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — Sony sets a hard disc deadline, and Bonfire dies eleven days after launch
@@ -19,6 +20,5 @@ Releases, reviews and the industry — short on purpose. Newest first.
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Rockstar's union vote fails three-to-one, and RuneScape players need new passwords
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — No console price cuts before 2028, and GTA 6 is steadier on Series X than PS5
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — GTA 6 is PlayStation's biggest launch ever; ex-Respawn studio Gravity Well goes dark
-- [Tue 24 Nov 2026](digests/2026-11-24.md) — Epic cuts Blueprints from UE6 and bets AI will port your game; GTA 6's 2022 hacker walks
 
-[Archive →](archive.md) · 34 older
+[Archive →](archive.md) · 35 older
