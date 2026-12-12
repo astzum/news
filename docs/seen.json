@@ -2,54 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://architectlabs.com/blog/frostbite",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.21885",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://github.com/Viren070/AIOStreams",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://github.com/deskflow/deskflow",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://github.com/jingyaogong/minimind",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://github.com/tobi/qmd",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://github.com/tristanbuckmaster/navier-stokes/",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.920-beta",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121481",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://vim-classic.org/news/vim-8.3.1-released.html",
-      "date": "2026-11-21"
-    },
-    {
       "url": "https://blog.ulalaunch.com/blog/vulcan-leo-1-updates",
       "date": "2026-11-22"
     },
@@ -888,6 +840,58 @@
     {
       "url": "https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://eprint.iacr.org/2026/3187",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/Ray-lea/Argus",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/egoist/mygo",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/karpathy/autoresearch",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/steelbrain/reims-vgpu",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "date": "2026-12-13"
     }
   ]
 }

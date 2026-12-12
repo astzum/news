@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Sun 13 Dec 2026](digests/2026-12-13.md) — ECDLP goes subexponential on paper; MediaTek routers hand out WPA3 without the password
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — GitLab ships a hidden agent instruction block on every instance; GPT-6.3 Astra lands
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — orjson has unpatched RCE bugs and no maintainer; 1.1.1.1 leaves Belgium on 2 January
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Open-IOV runs stock NVIDIA drivers in VMs; Kimi K3.1 Pro matches June's closed frontier
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Structured lattices fall, giant PQC keys beat censors, and nginx throttled by a cgroup
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Malware inside GGUF weights, Hera's crater, and Knuth stops reading errata
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — Nine more OpenAI proofs, Google factors unconditionally, and Lipton calls it pollution
-- [Wed 25 Nov 2026](digests/2026-11-25.md) — Two labs claim VP ≠ VNP; PyTorch's KL divergence is wrong; Stalwart replaces Exchange
 
-[Archive →](archive.md) · 67 older
+[Archive →](archive.md) · 68 older

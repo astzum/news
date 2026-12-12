@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Wed 25 Nov 2026](digests/2026-11-25.md) — Two labs claim VP ≠ VNP; PyTorch's KL divergence is wrong; Stalwart replaces Exchange
 - [Tue 24 Nov 2026](digests/2026-11-24.md) — Huang is back at Nvidia; GLM-5.4 loops its layers; Ladybird ships an alpha
 - [Mon 23 Nov 2026](digests/2026-11-23.md) — Canary prompts catch three breached inference providers; BepiColombo makes orbit
 - [Sun 22 Nov 2026](digests/2026-11-22.md) — Lean community certifies the Riemann Hypothesis proof; a GPGME double free
