@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Tue 24 Nov 2026](digests/2026-11-24.md) — UK gets the 2035 Women's World Cup, Raya avoids surgery, Giddey's 22 assists
 - [Mon 23 Nov 2026](digests/2026-11-23.md) — Liverpool 4-0 United on Pochettino's debut, Hull shock Brighton, Verstappen wins Vegas
 - [Sun 22 Nov 2026](digests/2026-11-22.md) — Leeds hammer Chelsea 4-1, Arsenal draw at Newcastle, Verstappen inherits Vegas pole
 - [Sat 21 Nov 2026](digests/2026-11-21.md) — Alonso rules three out for Leeds, Brady eyes a Chelsea stake, FIA signs off V8s for 2030
