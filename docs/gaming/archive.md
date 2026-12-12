@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Wed 25 Nov 2026](digests/2026-11-25.md) — GTA 6 is PlayStation's biggest launch ever; ex-Respawn studio Gravity Well goes dark
 - [Tue 24 Nov 2026](digests/2026-11-24.md) — Epic cuts Blueprints from UE6 and bets AI will port your game; GTA 6's 2022 hacker walks
 - [Mon 23 Nov 2026](digests/2026-11-23.md) — Nicalis strips AI music from Binding of Isaac; GTA 6 ate a quarter of Comcast's network
 - [Sun 22 Nov 2026](digests/2026-11-22.md) — GTA 6 filled 61% of active US PS5s on day one; Ubisoft cuts 166 more jobs
