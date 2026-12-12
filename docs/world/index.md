@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Sun 13 Dec 2026](digests/2026-12-13.md) — Serbian factory blast kills 11; holiday ceasefires backed; heatwave covers the country
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — Eisenkot sworn in as Israel's PM, Putin floats a New Year truce, battery rebate cut
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — Hacking wave hits 15 Australian firms, MYEFO cuts $13b, Knesset votes on Netanyahu
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Fed hikes rates, Israel votes on Netanyahu's successor, TikTok fined in Australia
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — House prices fall fastest in 40 years; India moves to expand its parliament
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Spain's count begins, Victorian Labor is swept out, Ebola deaths pass 6,000
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — US tariffs on 14 economies, inflation hits 4.9%, NSW rail strike from Friday
-- [Wed 25 Nov 2026](digests/2026-11-25.md) — Nato on Russian space nukes, Israel kills Hamas security chief, big four audits rebuked
 
-[Archive →](archive.md) · 35 older
+[Archive →](archive.md) · 36 older
