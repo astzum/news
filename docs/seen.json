@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://blog.ulalaunch.com/blog/vulcan-leo-1-updates",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://ffmpeg.org/download.html",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://github.com/Billionmail/BillionMail",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://github.com/FujiwaraChoki/supoclip",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://github.com/kagent-dev/kagent",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://github.com/microsoft/PyRIT",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://simple-bench.com/",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://www.servethehome.com/jedec-previews-ddr6-memory-standard-2-35x-more-bandwidth-44-narrower-dimms/",
-      "date": "2026-11-22"
-    },
-    {
       "url": "https://devsh0.github.io/microarchitecture,/intel,/computer-architecture/2026/11/17/reversing-the-next-page-prefetcher-in-skylake-x.html",
       "date": "2026-11-23"
     },
@@ -892,6 +840,54 @@
     {
       "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://blacklight.science/posts/papers-report-rng-data",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/AlexsJones/llmfit",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/abhinavxd/libredesk",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/hindsightai/hindsight",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/abc/",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://safe-c-project.github.io/",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "date": "2026-12-14"
     }
   ]
 }
