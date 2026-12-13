@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Thu 26 Nov 2026](digests/2026-11-26.md) — US tariffs on 14 economies, inflation hits 4.9%, NSW rail strike from Friday
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — Nato on Russian space nukes, Israel kills Hamas security chief, big four audits rebuked
 - [Tue 24 Nov 2026](digests/2026-11-24.md) — Huang back at Nvidia; Treasury tips 5%-plus jobless rate; Russia warns Estonia
 - [Mon 23 Nov 2026](digests/2026-11-23.md) — COP31 ends with no deal; EU-Indonesia trade pact signed; 36 missing in Jakarta fire
