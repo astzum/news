@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://bsky.app/profile/matpiscatella.bsky.social/post/3n2r4ylvpik22",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://news.xbox.com/en-us/2026/09/03/xbox-cloud-gaming-changes/",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://www.eurogamer.net/gta-6-review-bombed-metacritic-user-score",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://www.gamefile.news/p/gta-vi-xbox-cloud-launch-sales",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://www.gamesindustry.biz/ubisoft-lays-off-166-staff-in-montreal-and-quebec-studios",
-      "date": "2026-11-22"
-    },
-    {
       "url": "https://kotaku.com/binding-of-isaac-update-review-bombed-over-ai-generated-music-in-gta-6-mode-woke-up-to-a-sht-show-obviously-i-had-no-idea-2000759213",
       "date": "2026-11-23"
     },
@@ -423,6 +403,30 @@
     {
       "url": "https://www.gamesradar.com/games/action/007-first-light-is-adding-a-bunch-of-new-missions-as-it-tops-5-million-copies-sold-launch-is-just-the-beginning/",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://github.com/ZDoom/gzdoom",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://segauniverse.sega.jp/en/news/detail/225/",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.ioi.dk/hitman/news/2026/hitman-ioi-access-announcements",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
+      "date": "2026-12-14"
     }
   ]
 }
