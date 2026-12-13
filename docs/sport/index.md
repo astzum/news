@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Mon 14 Dec 2026](digests/2026-12-14.md) — Arsenal go six clear; Jackson hat-trick in a 0–6 rout sets up Villa's trip to Chelsea
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — Chelsea twice lead at City and draw 3–3, two VAR calls deciding it; Emegha limps off
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — Alonso talks to Palmer and Rogers; nine English clubs, no European wins; V8s back
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — Mourinho's Madrid rout Arsenal, Porto win at Anfield; no English win in matchday six
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Chelsea's board back Alonso; City put five decisions in writing; Watson's season over
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Chelsea lose a third in a row; Timber rescues Arsenal; Antonelli wins in Qatar
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — Arsenal and Man City both held at home in the Champions League; Tatum scores 41
-- [Wed 25 Nov 2026](digests/2026-11-25.md) — Tarkowski's first red in 351 games as Brentford put four past Everton
 
-[Archive →](archive.md) · 35 older
+[Archive →](archive.md) · 36 older

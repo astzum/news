@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://www.chelseafc.com/en/news/article/alonso-updates-on-caicedos-game-changing-injury",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://www.chelseafc.com/en/news/article/match-report-chelsea-1-4-leeds",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://www.espn.com/nba/story/_/id/50546191/james-harden-explodes-51-points-propels-cavs-pacers",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://www.formula1.com/en/latest/article/antonelli-quickest-in-las-vegas-gp-qualifying-as-verstappen-inherits-pole-position.6R7udh8iYMHunSOGI6zStK",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/nov/21/bournemouth-nottingham-forest-premier-league-match-report",
-      "date": "2026-11-22"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/nov/21/newcastle-arsenal-premier-league-match-report",
-      "date": "2026-11-22"
-    },
-    {
       "url": "https://www.bbc.co.uk/sport/formula1/articles/c6j9mepj0j1go",
       "date": "2026-11-23"
     },
@@ -387,6 +363,26 @@
     {
       "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.bbc.com/sport/football/live/cr1ew2d6j3lwt",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.espn.com/nba/recap?gameId=401910094",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/13/arsenal-bournemouth-premier-league-match-report",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/13/coventry-aston-villa-premier-league-match-report",
+      "date": "2026-12-14"
     }
   ]
 }
