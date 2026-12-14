@@ -2,62 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://devsh0.github.io/microarchitecture,/intel,/computer-architecture/2026/11/17/reversing-the-next-page-prefetcher-in-skylake-x.html",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://github.com/aquasecurity/trivy",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://github.com/cursor/plugins",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://github.com/microsoft/BitNet",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://github.com/runkids/skillshare",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://openai.com/index/perplexity-and-intelligence/",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://pwn.ai/upload2shell/research.html",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://www.nature.com/articles/d41586-026-03803-8",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://www.servethehome.com/centec-zx530s-24s2cq-review/",
-      "date": "2026-11-23"
-    },
-    {
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "date": "2026-11-24"
     },
@@ -888,6 +832,58 @@
     {
       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
       "date": "2026-12-14"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/updates/",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-14-2026/78844",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/flectar/mail",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/horizon-rust/horizon",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/jamiepine/voicebox",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/pocket-id/pocket-id",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive/",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/11/4",
+      "date": "2026-12-15"
     }
   ]
 }

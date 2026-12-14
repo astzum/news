@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Tue 15 Dec 2026](digests/2026-12-15.md) — Dropbear leaks SSH keys through signing timing; HCP Terraform dark for five days
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — A Lean proof of the Riemann hypothesis survives an independent replay
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — ECDLP goes subexponential on paper; MediaTek routers hand out WPA3 without the password
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — GitLab ships a hidden agent instruction block on every instance; GPT-6.3 Astra lands
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — NSA says move now, Laravel ships a Rust framework, shock waves run backwards
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Amazon ships an open-weights frontier model, a verdict on the lattice attack, 2 °C for 11 days
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Structured lattices fall, giant PQC keys beat censors, and nginx throttled by a cgroup
-- [Mon 30 Nov 2026](digests/2026-11-30.md) — Malware inside GGUF weights, Hera's crater, and Knuth stops reading errata
 
-[Archive →](archive.md) · 69 older
+[Archive →](archive.md) · 70 older
