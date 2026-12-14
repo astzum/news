@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Tue 15 Dec 2026](digests/2026-12-15.md) — Mateta double sends Man United 19th; Vasseur quits Ferrari; Wembanyama 46
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — Arsenal go six clear; Jackson hat-trick in a 0–6 rout sets up Villa's trip to Chelsea
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — Chelsea twice lead at City and draw 3–3, two VAR calls deciding it; Emegha limps off
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — Alonso talks to Palmer and Rogers; nine English clubs, no European wins; V8s back
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Chelsea's injured all stay out for Palace; Wilcox gone at United; Silver eyes shorter games
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Chelsea's board back Alonso; City put five decisions in writing; Watson's season over
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Chelsea lose a third in a row; Timber rescues Arsenal; Antonelli wins in Qatar
-- [Thu 26 Nov 2026](digests/2026-11-26.md) — Arsenal and Man City both held at home in the Champions League; Tatum scores 41
 
-[Archive →](archive.md) · 36 older
+[Archive →](archive.md) · 37 older
