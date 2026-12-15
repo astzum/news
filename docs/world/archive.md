@@ -4,6 +4,10 @@ title: "Archive"
 
 # Archive
 
+## December 2026
+
+- [Tue 01 Dec 2026](digests/2026-12-01.md) — House prices fall fastest in 40 years; India moves to expand its parliament
+
 ## November 2026
 
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Spain's count begins, Victorian Labor is swept out, Ebola deaths pass 6,000

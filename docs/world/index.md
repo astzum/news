@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Wed 16 Dec 2026](digests/2026-12-16.md) — Largest Ukraine POW swap; Trump rejects global AI rules; housing sheds $500b
 - [Tue 15 Dec 2026](digests/2026-12-15.md) — Russia agrees holiday truces; Gansu quake kills 61; UK blames FSB for energy hack
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — Tankers hit mines in Hormuz; G20 opens in Miami; Sydney marks a year since Bondi
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — Serbian factory blast kills 11; holiday ceasefires backed; heatwave covers the country
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — India remakes its parliament, November breaks 2°C, and Sydney bakes at 39.
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — PNG rejects Bougainville independence, Russia hits Kyiv embassies, GDP crawls 0.3%
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Eisenkot nears a majority, India votes to expand parliament, 224 die off Mauritania
-- [Tue 01 Dec 2026](digests/2026-12-01.md) — House prices fall fastest in 40 years; India moves to expand its parliament
 
-[Archive →](archive.md) · 38 older
+[Archive →](archive.md) · 39 older
