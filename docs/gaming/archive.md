@@ -4,6 +4,10 @@ title: "Archive"
 
 # Archive
 
+## December 2026
+
+- [Tue 01 Dec 2026](digests/2026-12-01.md) — Yager files for insolvency, Dawn of War IV reviews well, and GTA 6 tops the album chart
+
 ## November 2026
 
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Rockstar's union vote fails three-to-one, and RuneScape players need new passwords

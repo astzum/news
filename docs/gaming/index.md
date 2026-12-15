@@ -6,6 +6,7 @@ title: "Gaming"
 
 Releases, reviews and the industry — short on purpose. Newest first.
 
+- [Wed 16 Dec 2026](digests/2026-12-16.md) — Roblox forces ads into free games, and nWay closes after 15 years
 - [Tue 15 Dec 2026](digests/2026-12-15.md) — Nintendo takes aim at eShop shovelware, and Fnatic is bought out of administration
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — EVE Online's breach ties characters to real names, and Halo brings Firefight back
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — Xbox morale slips in a leaked survey, and Path of Exile 2 hits 628k on Steam
@@ -19,6 +20,5 @@ Releases, reviews and the industry — short on purpose. Newest first.
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — Halo goes to a studio that hasn't shipped a game, and Activision QA win a contract
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — Steam's first November revenue dip, and Take-Two wipes 7,900 GTA 6 port repos
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Valve cancels February's Next Fest, and layoffs hit EVE Online and Star Wars Eclipse
-- [Tue 01 Dec 2026](digests/2026-12-01.md) — Yager files for insolvency, Dawn of War IV reviews well, and GTA 6 tops the album chart
 
-[Archive →](archive.md) · 38 older
+[Archive →](archive.md) · 39 older
