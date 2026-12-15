@@ -4,6 +4,10 @@ title: "Archive"
 
 # Archive
 
+## December 2026
+
+- [Tue 01 Dec 2026](digests/2026-12-01.md) — Structured lattices fall, giant PQC keys beat censors, and nginx throttled by a cgroup
+
 ## November 2026
 
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Malware inside GGUF weights, Hera's crater, and Knuth stops reading errata

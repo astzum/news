@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/davila7/claude-code-templates",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/kubescape/kubescape",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/obra/superpowers",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/soxoj/maigret",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://ladybird.org/posts/alpha/",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.phoronix.com/review/amd-epyc-9006-7601",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://z.ai/blog/glm-5.4",
-      "date": "2026-11-24"
-    },
-    {
       "url": "https://arxiv.org/abs/2611.30835",
       "date": "2026-11-25"
     },
@@ -884,6 +832,58 @@
     {
       "url": "https://www.openwall.com/lists/oss-security/2026/12/11/4",
       "date": "2026-12-15"
+    },
+    {
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/imputnet/helium",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/koala73/worldmonitor",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/mostlygeek/llama-swap",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/nyosegawa/speech.cpp",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://go.dev/blog/llm-era",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://www.phoronix.com/review/linux-510-linux-74",
+      "date": "2026-12-16"
     }
   ]
 }
