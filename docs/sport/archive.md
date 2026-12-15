@@ -6,6 +6,7 @@ title: "Archive"
 
 ## November 2026
 
+- [Mon 30 Nov 2026](digests/2026-11-30.md) — Chelsea lose a third in a row; Timber rescues Arsenal; Antonelli wins in Qatar
 - [Thu 26 Nov 2026](digests/2026-11-26.md) — Arsenal and Man City both held at home in the Champions League; Tatum scores 41
 - [Wed 25 Nov 2026](digests/2026-11-25.md) — Tarkowski's first red in 351 games as Brentford put four past Everton
 - [Tue 24 Nov 2026](digests/2026-11-24.md) — UK gets the 2035 Women's World Cup, Raya avoids surgery, Giddey's 22 assists

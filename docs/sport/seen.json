@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjx2rqpr7l9lo",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx30g83716lzo",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.espn.com/nba/recap?gameId=401910032",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.espn.com/nba/recap?gameId=401910035",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.theguardian.com/sport/2026/nov/23/max-verstappen-red-bull-f1-formula-one-las-vegas-grand-prix",
-      "date": "2026-11-24"
-    },
-    {
       "url": "https://www.bbc.co.uk/sport/football/articles/ck868g93djl5o",
       "date": "2026-11-25"
     },
@@ -371,6 +351,26 @@
     {
       "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
       "date": "2026-12-15"
+    },
+    {
+      "url": "https://www.bbc.com/sport/football/articles/cqpv9gm1dlvpo",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://www.espn.com/nba/story/_/id/50786748/rollins-washington-ejected-altercation-bucks-mavs",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://www.espn.com/nba/story/_/id/50786859/grizzlies-cedric-coward-scores-career-high-44-points-win-warriors",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
+      "date": "2026-12-16"
     }
   ]
 }
