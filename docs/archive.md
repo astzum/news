@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Wed 02 Dec 2026](digests/2026-12-02.md) — Amazon ships an open-weights frontier model, a verdict on the lattice attack, 2 °C for 11 days
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Structured lattices fall, giant PQC keys beat censors, and nginx throttled by a cgroup
 
 ## November 2026

@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Thu 17 Dec 2026](digests/2026-12-17.md) — Google gates a cyber model, Redis rotates its signing key, ATP's parts turn up on Bennu
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — A model in the exploit loop makes an nginx heap overflow reliable; Go shuts the LLM tap
 - [Tue 15 Dec 2026](digests/2026-12-15.md) — Dropbear leaks SSH keys through signing timing; HCP Terraform dark for five days
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — A Lean proof of the Riemann hypothesis survives an independent replay
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Labs confirm AI found cracks in ECC; Chrome and OpenSSH move; Qwen4 opens
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — WireGuard plans a v2, Gaia drops 400 TB, Europe ships a fully open 9B
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — NSA says move now, Laravel ships a Rust framework, shock waves run backwards
-- [Wed 02 Dec 2026](digests/2026-12-02.md) — Amazon ships an open-weights frontier model, a verdict on the lattice attack, 2 °C for 11 days
 
-[Archive →](archive.md) · 71 older
+[Archive →](archive.md) · 72 older

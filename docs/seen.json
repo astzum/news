@@ -2,38 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://arxiv.org/abs/2611.30835",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://openai.com/index/introducing-shirudo",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.nature.com/articles/s41586-026-11155-6",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.servethehome.com/asus-turbo-radeon-pro-ai-r9700-review/",
-      "date": "2026-11-25"
-    },
-    {
       "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
       "date": "2026-11-26"
     },
@@ -884,6 +852,58 @@
     {
       "url": "https://www.phoronix.com/review/linux-510-linux-74",
       "date": "2026-12-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.23815",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/Zaneris/passenger",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/ikawrakow/ik_llama.cpp",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/ruvnet/RuView",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/vshulcz/deja-vu",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+      "date": "2026-12-17"
     }
   ]
 }
