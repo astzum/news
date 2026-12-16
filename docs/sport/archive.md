@@ -4,6 +4,10 @@ title: "Archive"
 
 # Archive
 
+## December 2026
+
+- [Tue 01 Dec 2026](digests/2026-12-01.md) — Chelsea's board back Alonso; City put five decisions in writing; Watson's season over
+
 ## November 2026
 
 - [Mon 30 Nov 2026](digests/2026-11-30.md) — Chelsea lose a third in a row; Timber rescues Arsenal; Antonelli wins in Qatar

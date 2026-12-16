@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Thu 17 Dec 2026](digests/2026-12-17.md) — City put five past Bradford and keep a back door into Europe; Newcastle want a new ground
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — Hull gift-wrapped into the top six; Lambiase to McLaren; Coward 44 beats Curry 40
 - [Tue 15 Dec 2026](digests/2026-12-15.md) — Mateta double sends Man United 19th; Vasseur quits Ferrari; Wembanyama 46
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — Arsenal go six clear; Jackson hat-trick in a 0–6 rout sets up Villa's trip to Chelsea
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Chelsea 3-0 Liverpool, and a fan blockade pushed Man Utd's kick-off back 95 minutes
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — Colwill and Estevao score in stoppage time to beat Palace; Arsenal draw a third time
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Chelsea's injured all stay out for Palace; Wilcox gone at United; Silver eyes shorter games
-- [Tue 01 Dec 2026](digests/2026-12-01.md) — Chelsea's board back Alonso; City put five decisions in writing; Watson's season over
 
-[Archive →](archive.md) · 38 older
+[Archive →](archive.md) · 39 older

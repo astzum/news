@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck868g93djl5o",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmqx5eynvpqno",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.espn.com/nba/recap?gameId=401910039",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.espn.com/nba/recap?gameId=401910045",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/nov/24/galatasaray-aston-villa-champions-league-match-report",
-      "date": "2026-11-25"
-    },
-    {
       "url": "https://www.bbc.co.uk/sport/football/live/c3j4rne5ny5et",
       "date": "2026-11-26"
     },
@@ -371,6 +351,30 @@
     {
       "url": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
       "date": "2026-12-16"
+    },
+    {
+      "url": "https://www.bbc.com/sport/football/articles/c6lyw05nr03eo",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.bbc.com/sport/football/articles/ck792pyq3z9po",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.espn.com/nba/recap?gameId=401910115",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.nufc.co.uk/en/news/newcastle-united-sets-out-bold-ambition-for-a-new-world-class-stadium",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
+      "date": "2026-12-17"
     }
   ]
 }
