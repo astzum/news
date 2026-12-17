@@ -2,46 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.31286",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://github.com/n8n-io/nod",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://github.com/openai/math/blob/main/history.md",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://hex.pm/blog/security-incident-on-hexpm",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://prismml.com/news/bonsai-2-5-27b",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.servethehome.com/supermicro-sys-e103-14p-h-fanless-panther-lake-review/",
-      "date": "2026-11-26"
-    },
-    {
       "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
       "date": "2026-11-30"
     },
@@ -904,6 +864,50 @@
     {
       "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
       "date": "2026-12-17"
+    },
+    {
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/longbridge/gpui-kit",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/systemd/systemd/releases/tag/v263",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/weave-os/router",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.anthropic.com/conjectures",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.mpsd.mpg.de/1254099/2026-12-guo-moll-nature-superconductor",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.trendforce.com/price/dram/dram_spot",
+      "date": "2026-12-18"
     }
   ]
 }
