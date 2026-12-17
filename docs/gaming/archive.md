@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Thu 03 Dec 2026](digests/2026-12-03.md) — Steam's first November revenue dip, and Take-Two wipes 7,900 GTA 6 port repos
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Valve cancels February's Next Fest, and layoffs hit EVE Online and Star Wars Eclipse
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Yager files for insolvency, Dawn of War IV reviews well, and GTA 6 tops the album chart
 
