@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Wed 02 Dec 2026](digests/2026-12-02.md) — Chelsea's injured all stay out for Palace; Wilcox gone at United; Silver eyes shorter games
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Chelsea's board back Alonso; City put five decisions in writing; Watson's season over
 
 ## November 2026
