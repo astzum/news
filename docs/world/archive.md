@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Fri 04 Dec 2026](digests/2026-12-04.md) — India remakes its parliament, November breaks 2°C, and Sydney bakes at 39.
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — PNG rejects Bougainville independence, Russia hits Kyiv embassies, GDP crawls 0.3%
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Eisenkot nears a majority, India votes to expand parliament, 224 die off Mauritania
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — House prices fall fastest in 40 years; India moves to expand its parliament
