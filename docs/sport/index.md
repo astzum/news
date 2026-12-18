@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Sat 19 Dec 2026](digests/2026-12-19.md) — Chelsea fans score the owners 1.91/5; Everton reach the League Cup semis to face City
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — João Pedro back in Chelsea training; Liverpool and bottom-placed Palace reach the League Cup semis
 - [Thu 17 Dec 2026](digests/2026-12-17.md) — City put five past Bradford and keep a back door into Europe; Newcastle want a new ground
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — Hull gift-wrapped into the top six; Lambiase to McLaren; Coward 44 beats Curry 40
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — Chelsea draw Man Utd in the FA Cup; Bezos consortium cleared for 38% of Liverpool
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — Verstappen wins the finale; a Norris penalty costs McLaren third by a single point
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Chelsea 3-0 Liverpool, and a fan blockade pushed Man Utd's kick-off back 95 minutes
-- [Fri 04 Dec 2026](digests/2026-12-04.md) — Colwill and Estevao score in stoppage time to beat Palace; Arsenal draw a third time
 
-[Archive →](archive.md) · 40 older
+[Archive →](archive.md) · 41 older
