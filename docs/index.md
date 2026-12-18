@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Sat 19 Dec 2026](digests/2026-12-19.md) — Anthropic ships a verified systems language, a 9.6 Keycloak takeover, LTE on a $5 chip
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — A root bug in every Linux kernel since 2018, Mistral goes small, a −10°C superconductor
 - [Thu 17 Dec 2026](digests/2026-12-17.md) — Google gates a cyber model, Redis rotates its signing key, ATP's parts turn up on Bennu
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — A model in the exploit loop makes an nginx heap overflow reliable; Go shuts the LLM tap
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — TeamViewer ships a CVSS 10.0 fix; hex.pm's attacker was a researcher's AI agent
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — OpenSSH and Minisign ship post-quantum signatures; Intel marks an HT bug No Fix
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Labs confirm AI found cracks in ECC; Chrome and OpenSSH move; Qwen4 opens
-- [Fri 04 Dec 2026](digests/2026-12-04.md) — WireGuard plans a v2, Gaia drops 400 TB, Europe ships a fully open 9B
 
-[Archive →](archive.md) · 73 older
+[Archive →](archive.md) · 74 older
