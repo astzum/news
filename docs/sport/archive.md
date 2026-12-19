@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Sun 06 Dec 2026](digests/2026-12-06.md) — Chelsea 3-0 Liverpool, and a fan blockade pushed Man Utd's kick-off back 95 minutes
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — Colwill and Estevao score in stoppage time to beat Palace; Arsenal draw a third time
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Chelsea's injured all stay out for Palace; Wilcox gone at United; Silver eyes shorter games
 - [Tue 01 Dec 2026](digests/2026-12-01.md) — Chelsea's board back Alonso; City put five decisions in writing; Watson's season over
