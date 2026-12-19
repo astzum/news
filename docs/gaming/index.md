@@ -6,6 +6,7 @@ title: "Gaming"
 
 Releases, reviews and the industry — short on purpose. Newest first.
 
+- [Sun 20 Dec 2026](digests/2026-12-20.md) — Valve blocks demo events, Halo gets a film, and Epic pulls Palworld after three days
 - [Sat 19 Dec 2026](digests/2026-12-19.md) — Paradox mandates genAI use, and Sony says 100m PS5s means no rush to the PS6
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — GTA 6 powers a record US November, and the EU opens state aid to games
 - [Thu 17 Dec 2026](digests/2026-12-17.md) — EA is folded into Savvy Entertainment, and Squadron 42 finally has a date
@@ -19,6 +20,5 @@ Releases, reviews and the industry — short on purpose. Newest first.
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — Sony sets a hard disc deadline, and Bonfire dies eleven days after launch
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — Sony's own store is out of new PS5s, and Tim Sweeney says Epic is all in on AI
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — GTA 6 cut PlayStation's other games by 38%, and Twitch hires Discord's chairman
-- [Sun 06 Dec 2026](digests/2026-12-06.md) — UK tells games to fix loot boxes, and Playtika blames AI for cutting 15% of staff
 
-[Archive →](archive.md) · 42 older
+[Archive →](archive.md) · 43 older

@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Sun 06 Dec 2026](digests/2026-12-06.md) — UK tells games to fix loot boxes, and Playtika blames AI for cutting 15% of staff
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — Halo goes to a studio that hasn't shipped a game, and Activision QA win a contract
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — Steam's first November revenue dip, and Take-Two wipes 7,900 GTA 6 port repos
 - [Wed 02 Dec 2026](digests/2026-12-02.md) — Valve cancels February's Next Fest, and layoffs hit EVE Online and Star Wars Eclipse
