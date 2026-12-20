@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Mon 21 Dec 2026](digests/2026-12-21.md) — Arsenal go six clear, United bottom at Christmas, and Ipswich sack Gary O'Neil
 - [Sun 20 Dec 2026](digests/2026-12-20.md) — Chelsea's women go seven clear; Haaland's double cuts Arsenal's lead to three
 - [Sat 19 Dec 2026](digests/2026-12-19.md) — Chelsea fans score the owners 1.91/5; Everton reach the League Cup semis to face City
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — João Pedro back in Chelsea training; Liverpool and bottom-placed Palace reach the League Cup semis
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Raphinha sinks City, Villa and United held late; Eriksen retires at 34
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — Curry's 47 and Barnes's 54 on a quiet night; Rice ties himself to Arsenal to 2031
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — Chelsea draw Man Utd in the FA Cup; Bezos consortium cleared for 38% of Liverpool
-- [Mon 07 Dec 2026](digests/2026-12-07.md) — Verstappen wins the finale; a Norris penalty costs McLaren third by a single point
 
-[Archive →](archive.md) · 42 older
+[Archive →](archive.md) · 43 older
