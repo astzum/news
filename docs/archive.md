@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Mon 07 Dec 2026](digests/2026-12-07.md) — OpenSSH and Minisign ship post-quantum signatures; Intel marks an HT bug No Fix
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Labs confirm AI found cracks in ECC; Chrome and OpenSSH move; Qwen4 opens
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — WireGuard plans a v2, Gaia drops 400 TB, Europe ships a fully open 9B
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — NSA says move now, Laravel ships a Rust framework, shock waves run backwards

@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Mon 21 Dec 2026](digests/2026-12-21.md) — Gemini streamed strangers' chat titles, Ruby 4.1 cuts RAM, air CO2 becomes plastic
 - [Sun 20 Dec 2026](digests/2026-12-20.md) — Anthropic caps Claude's AI research, Meta ships a 30B local agent, Git 3.0 looms
 - [Sat 19 Dec 2026](digests/2026-12-19.md) — Anthropic ships a verified systems language, a 9.6 Keycloak takeover, LTE on a $5 chip
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — A root bug in every Linux kernel since 2018, Mistral goes small, a −10°C superconductor
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Open-IOV runs stock NVIDIA drivers in VMs; Kimi K3.1 Pro matches June's closed frontier
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — HashiCorp's build systems were breached; a 2017 kernel bug lets any user steal TCP ports
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — TeamViewer ships a CVSS 10.0 fix; hex.pm's attacker was a researcher's AI agent
-- [Mon 07 Dec 2026](digests/2026-12-07.md) — OpenSSH and Minisign ship post-quantum signatures; Intel marks an HT bug No Fix
 
-[Archive →](archive.md) · 75 older
+[Archive →](archive.md) · 76 older
