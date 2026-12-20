@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Mon 07 Dec 2026](digests/2026-12-07.md) — Netanyahu's exit goes to a Knesset vote, Houthis hit Riyadh, China's orbital test
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Gulf war widens, an Australian killed in Pakistan, Israel's coalition deadline hits
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — India remakes its parliament, November breaks 2°C, and Sydney bakes at 39.
 - [Thu 03 Dec 2026](digests/2026-12-03.md) — PNG rejects Bougainville independence, Russia hits Kyiv embassies, GDP crawls 0.3%
