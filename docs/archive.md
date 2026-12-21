@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Tue 08 Dec 2026](digests/2026-12-08.md) — TeamViewer ships a CVSS 10.0 fix; hex.pm's attacker was a researcher's AI agent
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — OpenSSH and Minisign ship post-quantum signatures; Intel marks an HT bug No Fix
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Labs confirm AI found cracks in ECC; Chrome and OpenSSH move; Qwen4 opens
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — WireGuard plans a v2, Gaia drops 400 TB, Europe ships a fully open 9B
