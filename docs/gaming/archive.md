@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Tue 08 Dec 2026](digests/2026-12-08.md) — Sony's own store is out of new PS5s, and Tim Sweeney says Epic is all in on AI
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — GTA 6 cut PlayStation's other games by 38%, and Twitch hires Discord's chairman
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — UK tells games to fix loot boxes, and Playtika blames AI for cutting 15% of staff
 - [Fri 04 Dec 2026](digests/2026-12-04.md) — Halo goes to a studio that hasn't shipped a game, and Activision QA win a contract

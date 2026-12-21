@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://secure.runescape.com/m=news/november-28th-downtime?oldschool=1",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.ea.com/games/skate/skate/news/update-033-features",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.gamesindustry.biz/staff-at-grand-theft-auto-maker-rockstar-vote-against-union-recognition-deal",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.teamcherry.com.au/blog/its-cherry-time",
-      "date": "2026-11-30"
-    },
-    {
       "url": "https://automaton-media.com/en/news/developer-marvelous-seeking-65-voluntary-resignations-as-it-restructures-its-console-game-business/",
       "date": "2026-12-01"
     },
@@ -491,6 +471,34 @@
     {
       "url": "https://x.com/yokoyama_masa/status/2134274875246420396",
       "date": "2026-12-21"
+    },
+    {
+      "url": "https://automaton-media.com/en/news/umamusume-developer-cygames-has-absolutely-no-intention-of-using-ai-in-its-creative-works-at-this-time-according-to-executive/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.gamefile.news/p/sony-tariff-lawsuit-ruling-microsoft-update",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://x.com/superhys/status/2134032265399185650",
+      "date": "2026-12-22"
     }
   ]
 }
