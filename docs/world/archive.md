@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Wed 09 Dec 2026](digests/2026-12-09.md) — AfD takes a German state, Pentagon drafts Ukraine cutoff, Woolworths offline again
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — Eisenkot short of votes, record arms revenues, Treasury sees jobless at 5.25%
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — Netanyahu's exit goes to a Knesset vote, Houthis hit Riyadh, China's orbital test
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Gulf war widens, an Australian killed in Pakistan, Israel's coalition deadline hits

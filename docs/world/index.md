@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Wed 23 Dec 2026](digests/2026-12-23.md) — A caretaker UN chief, a Christmas Eve ceasefire in Ukraine, and El Niño at its peak.
 - [Tue 22 Dec 2026](digests/2026-12-22.md) — US House votes on chip export curbs, catastrophic fire danger in SA, 43 killed in Nyala
 - [Mon 21 Dec 2026](digests/2026-12-21.md) — Hezbollah fills central Beirut, Israel's protests turn violent, US defence bill fails
 - [Sun 20 Dec 2026](digests/2026-12-20.md) — Japan's defence overhaul, Russian drones in Romanian waters, UNIFIL's exit set
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — Eisenkot sworn in as Israel's PM, Putin floats a New Year truce, battery rebate cut
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — Hacking wave hits 15 Australian firms, MYEFO cuts $13b, Knesset votes on Netanyahu
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Fed hikes rates, Israel votes on Netanyahu's successor, TikTok fined in Australia
-- [Wed 09 Dec 2026](digests/2026-12-09.md) — AfD takes a German state, Pentagon drafts Ukraine cutoff, Woolworths offline again
 
-[Archive →](archive.md) · 45 older
+[Archive →](archive.md) · 46 older
