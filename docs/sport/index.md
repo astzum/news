@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Wed 23 Dec 2026](digests/2026-12-23.md) — Ten-man Villa win 2–0 at the Bridge; Sam Kerr agrees to rejoin Chelsea
 - [Tue 22 Dec 2026](digests/2026-12-22.md) — João Pedro back in the Chelsea squad for Villa; Boston make it nine straight
 - [Mon 21 Dec 2026](digests/2026-12-21.md) — Arsenal go six clear, United bottom at Christmas, and Ipswich sack Gary O'Neil
 - [Sun 20 Dec 2026](digests/2026-12-20.md) — Chelsea's women go seven clear; Haaland's double cuts Arsenal's lead to three
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — Alonso talks to Palmer and Rogers; nine English clubs, no European wins; V8s back
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — Mourinho's Madrid rout Arsenal, Porto win at Anfield; no English win in matchday six
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Raphinha sinks City, Villa and United held late; Eriksen retires at 34
-- [Wed 09 Dec 2026](digests/2026-12-09.md) — Curry's 47 and Barnes's 54 on a quiet night; Rice ties himself to Arsenal to 2031
 
-[Archive →](archive.md) · 44 older
+[Archive →](archive.md) · 45 older

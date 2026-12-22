@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Wed 09 Dec 2026](digests/2026-12-09.md) — Curry's 47 and Barnes's 54 on a quiet night; Rice ties himself to Arsenal to 2031
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — Chelsea draw Man Utd in the FA Cup; Bezos consortium cleared for 38% of Liverpool
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — Verstappen wins the finale; a Norris penalty costs McLaren third by a single point
 - [Sun 06 Dec 2026](digests/2026-12-06.md) — Chelsea 3-0 Liverpool, and a fan blockade pushed Man Utd's kick-off back 95 minutes
