@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Wed 23 Dec 2026](digests/2026-12-23.md) — Starship fully recovered, OpenWrt patches a root hole, the ISS is down to one loop
 - [Tue 22 Dec 2026](digests/2026-12-22.md) — Opus 5.6 redirects risky prompts, OpenAI's agents held a wedding, skills.sh overrun
 - [Mon 21 Dec 2026](digests/2026-12-21.md) — Gemini streamed strangers' chat titles, Ruby 4.1 cuts RAM, air CO2 becomes plastic
 - [Sun 20 Dec 2026](digests/2026-12-20.md) — Anthropic caps Claude's AI research, Meta ships a 30B local agent, Git 3.0 looms
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — GitLab ships a hidden agent instruction block on every instance; GPT-6.3 Astra lands
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — orjson has unpatched RCE bugs and no maintainer; 1.1.1.1 leaves Belgium on 2 January
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Open-IOV runs stock NVIDIA drivers in VMs; Kimi K3.1 Pro matches June's closed frontier
-- [Wed 09 Dec 2026](digests/2026-12-09.md) — HashiCorp's build systems were breached; a 2017 kernel bug lets any user steal TCP ports
 
-[Archive →](archive.md) · 77 older
+[Archive →](archive.md) · 78 older

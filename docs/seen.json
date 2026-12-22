@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://github.com/DeanChensj/jiangshan-map",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://github.com/crmne/zapfast",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://github.com/mattpocock/skills",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://github.com/toeverything/AFFiNE",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://github.com/yetone/magpie",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://scottaaronson.blog/?p=10405",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://www.servethehome.com/kioxia-gp2-series-ssd/",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
-      "date": "2026-12-01"
-    },
-    {
       "url": "https://astral.sh/blog/ty-1.0",
       "date": "2026-12-02"
     },
@@ -1044,6 +992,54 @@
     {
       "url": "https://www.phoronix.com/review/nvdriver-benchmarks",
       "date": "2026-12-22"
+    },
+    {
+      "url": "https://aurorasilicon.org/blog/aurora-beta/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/anomalyco/rune",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/earendil-works/pi",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/mbillow/localthings",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/t8y2/motty",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000092.html",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "date": "2026-12-23"
     }
   ]
 }
