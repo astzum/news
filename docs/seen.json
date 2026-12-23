@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://astral.sh/blog/ty-1.0",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://cirg.org/statements/1/",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://github.com/FiloSottile/age/releases/tag/v1.4.0",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://github.com/JustVugg/colibri",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://github.com/ardia-browser/ardia",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://github.com/ddalcu/mlx-serve",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://github.com/vercel-labs/agent-browser",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://pulse.climate.copernicus.eu/",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.usb2shell.com/",
-      "date": "2026-12-02"
-    },
-    {
       "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
       "date": "2026-12-03"
     },
@@ -1040,6 +988,42 @@
     {
       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "date": "2026-12-23"
+    },
+    {
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://floss.social/@forgejo/117831604053194879",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/deepseek-ai/3FS",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/the-shop/mitnc",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/torvalds/linux/tree/master/net/quic",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://hexrat.cc/pages/blog/2026_12_23",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://www.all-hands.dev/blog/openhands-is-joining-micro1",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "date": "2026-12-24"
     }
   ]
 }

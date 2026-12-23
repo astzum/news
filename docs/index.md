@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Thu 24 Dec 2026](digests/2026-12-24.md) — Forgejo Actions has a live hole, 23k repos back a no-Anthropic licence, QUIC lands
 - [Wed 23 Dec 2026](digests/2026-12-23.md) — Starship fully recovered, OpenWrt patches a root hole, the ISS is down to one loop
 - [Tue 22 Dec 2026](digests/2026-12-22.md) — Opus 5.6 redirects risky prompts, OpenAI's agents held a wedding, skills.sh overrun
 - [Mon 21 Dec 2026](digests/2026-12-21.md) — Gemini streamed strangers' chat titles, Ruby 4.1 cuts RAM, air CO2 becomes plastic
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — ECDLP goes subexponential on paper; MediaTek routers hand out WPA3 without the password
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — GitLab ships a hidden agent instruction block on every instance; GPT-6.3 Astra lands
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — orjson has unpatched RCE bugs and no maintainer; 1.1.1.1 leaves Belgium on 2 January
-- [Thu 10 Dec 2026](digests/2026-12-10.md) — Open-IOV runs stock NVIDIA drivers in VMs; Kimi K3.1 Pro matches June's closed frontier
 
-[Archive →](archive.md) · 78 older
+[Archive →](archive.md) · 79 older
