@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Thu 10 Dec 2026](digests/2026-12-10.md) — PIF moves to fold EA into Savvy, and 200-plus studios have shut in four years
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — Sony sets a hard disc deadline, and Bonfire dies eleven days after launch
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — Sony's own store is out of new PS5s, and Tim Sweeney says Epic is all in on AI
 - [Mon 07 Dec 2026](digests/2026-12-07.md) — GTA 6 cut PlayStation's other games by 38%, and Twitch hires Discord's chairman
