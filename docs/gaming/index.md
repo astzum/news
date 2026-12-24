@@ -6,6 +6,7 @@ title: "Gaming"
 
 Releases, reviews and the industry — short on purpose. Newest first.
 
+- [Fri 25 Dec 2026](digests/2026-12-25.md) — Square Enix's QA agents write their own test scripts, and Capcom draws its AI line
 - [Thu 24 Dec 2026](digests/2026-12-24.md) — An AI agent poisoned five game download sites, and Brotato's Workshop goes dark
 - [Wed 23 Dec 2026](digests/2026-12-23.md) — The FTC sues Roblox and its CEO, and Nintendo finally shows the Zelda film
 - [Tue 22 Dec 2026](digests/2026-12-22.md) — Console makers keep their tariff refunds, and Destiny: Rising gets an end date
@@ -19,6 +20,5 @@ Releases, reviews and the industry — short on purpose. Newest first.
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — EVE Online's breach ties characters to real names, and Halo brings Firefight back
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — Xbox morale slips in a leaked survey, and Path of Exile 2 hits 628k on Steam
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — GTA 6 takes eight awards, and an Xbox boycott call from the Game Awards stage
-- [Fri 11 Dec 2026](digests/2026-12-11.md) — Valve's Steam cut heads to a jury, and Tencent buys deeper into Assassin's Creed
 
-[Archive →](archive.md) · 47 older
+[Archive →](archive.md) · 48 older
