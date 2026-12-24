@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Fri 11 Dec 2026](digests/2026-12-11.md) — orjson has unpatched RCE bugs and no maintainer; 1.1.1.1 leaves Belgium on 2 January
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Open-IOV runs stock NVIDIA drivers in VMs; Kimi K3.1 Pro matches June's closed frontier
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — HashiCorp's build systems were breached; a 2017 kernel bug lets any user steal TCP ports
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — TeamViewer ships a CVSS 10.0 fix; hex.pm's attacker was a researcher's AI agent

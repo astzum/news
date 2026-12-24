@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://github.com/hieunc229/mailflare",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/v2026.49.0",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://github.com/we-promise/sure",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.hetzner.com/ai/inference-api/",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.nature.com/articles/s41586-026-11310-z",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "date": "2026-12-03"
-    },
-    {
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "date": "2026-12-04"
     },
@@ -1024,6 +972,58 @@
     {
       "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "date": "2026-12-24"
+    },
+    {
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/NVIDIA/NOCA",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/anomalyco/opencode",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/ardia-browser/ardia",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/l0ng-ai/openidea",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/rui314/mold/releases/tag/v3.1.0",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12601",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "date": "2026-12-25"
     }
   ]
 }
