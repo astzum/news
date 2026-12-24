@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Fri 25 Dec 2026](digests/2026-12-25.md) — US-China trade truce extended, Ukraine's Christmas ceasefire holds, a wet Sydney.
 - [Thu 24 Dec 2026](digests/2026-12-24.md) — US chip export curbs pass, Russia strikes before the truce, Serbia names a PM.
 - [Wed 23 Dec 2026](digests/2026-12-23.md) — A caretaker UN chief, a Christmas Eve ceasefire in Ukraine, and El Niño at its peak.
 - [Tue 22 Dec 2026](digests/2026-12-22.md) — US House votes on chip export curbs, catastrophic fire danger in SA, 43 killed in Nyala
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — Tankers hit mines in Hormuz; G20 opens in Miami; Sydney marks a year since Bondi
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — Serbian factory blast kills 11; holiday ceasefires backed; heatwave covers the country
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — Eisenkot sworn in as Israel's PM, Putin floats a New Year truce, battery rebate cut
-- [Fri 11 Dec 2026](digests/2026-12-11.md) — Hacking wave hits 15 Australian firms, MYEFO cuts $13b, Knesset votes on Netanyahu
 
-[Archive →](archive.md) · 47 older
+[Archive →](archive.md) · 48 older

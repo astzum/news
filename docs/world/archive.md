@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Fri 11 Dec 2026](digests/2026-12-11.md) — Hacking wave hits 15 Australian firms, MYEFO cuts $13b, Knesset votes on Netanyahu
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Fed hikes rates, Israel votes on Netanyahu's successor, TikTok fined in Australia
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — AfD takes a German state, Pentagon drafts Ukraine cutoff, Woolworths offline again
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — Eisenkot short of votes, record arms revenues, Treasury sees jobless at 5.25%
