@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Fri 11 Dec 2026](digests/2026-12-11.md) — Mourinho's Madrid rout Arsenal, Porto win at Anfield; no English win in matchday six
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Raphinha sinks City, Villa and United held late; Eriksen retires at 34
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — Curry's 47 and Barnes's 54 on a quiet night; Rice ties himself to Arsenal to 2031
 - [Tue 08 Dec 2026](digests/2026-12-08.md) — Chelsea draw Man Utd in the FA Cup; Bezos consortium cleared for 38% of Liverpool
