@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Sat 12 Dec 2026](digests/2026-12-12.md) — GTA 6 takes eight awards, and an Xbox boycott call from the Game Awards stage
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — Valve's Steam cut heads to a jury, and Tencent buys deeper into Assassin's Creed
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — PIF moves to fold EA into Savvy, and 200-plus studios have shut in four years
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — Sony sets a hard disc deadline, and Bonfire dies eleven days after launch
