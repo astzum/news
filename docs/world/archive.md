@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Sat 12 Dec 2026](digests/2026-12-12.md) — Eisenkot sworn in as Israel's PM, Putin floats a New Year truce, battery rebate cut
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — Hacking wave hits 15 Australian firms, MYEFO cuts $13b, Knesset votes on Netanyahu
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Fed hikes rates, Israel votes on Netanyahu's successor, TikTok fined in Australia
 - [Wed 09 Dec 2026](digests/2026-12-09.md) — AfD takes a German state, Pentagon drafts Ukraine cutoff, Woolworths offline again
