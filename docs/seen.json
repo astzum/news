@@ -2,46 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-26-12-1-POLARIS-VEGA.html",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.cosmos.esa.int/web/gaia/dr4-exoplanets",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
-      "date": "2026-12-04"
-    },
-    {
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "date": "2026-12-06"
     },
@@ -1024,6 +984,50 @@
     {
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
       "date": "2026-12-25"
+    },
+    {
+      "url": "https://calif.io/research/airdrop",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/89luca89/distrobox/releases/tag/2.0.0",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/alibaba/open-code-review",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/lz4/lz4/releases/tag/v1.12.0",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://github.com/pingdotgg/t3code",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/",
+      "date": "2026-12-26"
     }
   ]
 }
