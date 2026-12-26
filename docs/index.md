@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Sun 27 Dec 2026](digests/2026-12-27.md) — Three root-on-host holes in Proxmox, Freenet 1.0, and a chip export bill at 331-0
 - [Sat 26 Dec 2026](digests/2026-12-26.md) — A root backdoor in Debian's anacron, a 0-click AirDrop chain, LZ4's AI-written release
 - [Fri 25 Dec 2026](digests/2026-12-25.md) — A Dutch court pulls Meta's glasses, a 26B reasoner fits in 4.8 GB, mold links macOS
 - [Thu 24 Dec 2026](digests/2026-12-24.md) — Forgejo Actions has a live hole, 23k repos back a no-Anthropic licence, QUIC lands
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — A model in the exploit loop makes an nginx heap overflow reliable; Go shuts the LLM tap
 - [Tue 15 Dec 2026](digests/2026-12-15.md) — Dropbear leaks SSH keys through signing timing; HCP Terraform dark for five days
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — A Lean proof of the Riemann hypothesis survives an independent replay
-- [Sun 13 Dec 2026](digests/2026-12-13.md) — ECDLP goes subexponential on paper; MediaTek routers hand out WPA3 without the password
 
-[Archive →](archive.md) · 81 older
+[Archive →](archive.md) · 82 older
