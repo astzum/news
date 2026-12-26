@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Sun 13 Dec 2026](digests/2026-12-13.md) — Chelsea twice lead at City and draw 3–3, two VAR calls deciding it; Emegha limps off
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — Alonso talks to Palmer and Rogers; nine English clubs, no European wins; V8s back
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — Mourinho's Madrid rout Arsenal, Porto win at Anfield; no English win in matchday six
 - [Thu 10 Dec 2026](digests/2026-12-10.md) — Raphinha sinks City, Villa and United held late; Eriksen retires at 34

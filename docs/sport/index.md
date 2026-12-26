@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Sun 27 Dec 2026](digests/2026-12-27.md) — Brighton go second, Liverpool held at Hull, LeBron guards Bronny on Christmas Day
 - [Sat 26 Dec 2026](digests/2026-12-26.md) — Wembanyama 41 sinks the Knicks; Towns signs for $220m; United bottom at Christmas
 - [Fri 25 Dec 2026](digests/2026-12-25.md) — Penders signs to 2033; Doncic's quad clouds the LeBron reunion; Richarlison off to Turkey
 - [Thu 24 Dec 2026](digests/2026-12-24.md) — Vegas gets an NBA team for $13bn; Alonso puts Reece James's return in 2027
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — Hull gift-wrapped into the top six; Lambiase to McLaren; Coward 44 beats Curry 40
 - [Tue 15 Dec 2026](digests/2026-12-15.md) — Mateta double sends Man United 19th; Vasseur quits Ferrari; Wembanyama 46
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — Arsenal go six clear; Jackson hat-trick in a 0–6 rout sets up Villa's trip to Chelsea
-- [Sun 13 Dec 2026](digests/2026-12-13.md) — Chelsea twice lead at City and draw 3–3, two VAR calls deciding it; Emegha limps off
 
-[Archive →](archive.md) · 48 older
+[Archive →](archive.md) · 49 older
