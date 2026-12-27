@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Mon 14 Dec 2026](digests/2026-12-14.md) — Tankers hit mines in Hormuz; G20 opens in Miami; Sydney marks a year since Bondi
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — Serbian factory blast kills 11; holiday ceasefires backed; heatwave covers the country
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — Eisenkot sworn in as Israel's PM, Putin floats a New Year truce, battery rebate cut
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — Hacking wave hits 15 Australian firms, MYEFO cuts $13b, Knesset votes on Netanyahu

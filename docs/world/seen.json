@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://www.abc.net.au/news/2026-12-05/koala-park-officially-opens/107456868",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-to-phase-out-public-native-forest-logging-by-2030-and-invest-future-of-nsws-softwood-timber-industry",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.nsw.gov.au/ministerial-releases/pyrmont-metro-contract-awarded",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.smh.com.au/national/nsw/victim-tributes-and-police-everywhere-what-you-need-to-know-about-the-bondi-anniversary-concert-20261205-p61jl9.html",
-      "date": "2026-12-06"
-    },
-    {
       "url": "https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730",
       "date": "2026-12-07"
     },
@@ -707,6 +671,38 @@
     {
       "url": "https://www.smh.com.au/national/nsw/where-s-our-cut-the-northern-sydney-suburb-at-the-epicentre-of-nsw-s-data-centre-boom-20261226-p61lpe.html",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.smh.com.au/national/nsw/ship-s-fate-sealed-as-semi-submersible-sails-in-to-scoop-it-out-of-sydney-harbour-20261227-p61nk3.html",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.smh.com.au/national/nsw/the-new-metro-station-built-in-a-paddock-with-few-passengers-forecast-20261228-p61es1.html",
+      "date": "2026-12-28"
     }
   ]
 }

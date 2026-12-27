@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Mon 28 Dec 2026](digests/2026-12-28.md) — Israel escalates in Lebanon, Sudan names Ethiopia an aggressor, Hasina returns to Bangladesh.
 - [Sun 27 Dec 2026](digests/2026-12-27.md) — Russia hits Kyiv as the truce lapses, Serbia votes, data centres crowd Macquarie Park.
 - [Sat 26 Dec 2026](digests/2026-12-26.md) — Trump to sign China chip curbs, Finland downs a Russian missile, Sydney storm damage.
 - [Fri 25 Dec 2026](digests/2026-12-25.md) — US-China trade truce extended, Ukraine's Christmas ceasefire holds, a wet Sydney.
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Thu 17 Dec 2026](digests/2026-12-17.md) — Israeli fire kills UN peacekeepers; US-India trade deal; NSW Police pull services offline
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — Largest Ukraine POW swap; Trump rejects global AI rules; housing sheds $500b
 - [Tue 15 Dec 2026](digests/2026-12-15.md) — Russia agrees holiday truces; Gansu quake kills 61; UK blames FSB for energy hack
-- [Mon 14 Dec 2026](digests/2026-12-14.md) — Tankers hit mines in Hormuz; G20 opens in Miami; Sydney marks a year since Bondi
 
-[Archive →](archive.md) · 50 older
+[Archive →](archive.md) · 51 older
