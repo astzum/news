@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://github.com/ayghri/i-have-adhd",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://github.com/magnitudedev/magnitude",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://github.com/p-e-w/heretic",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://github.com/pydantic/monty",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://github.com/stablyai/orca",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://ziglang.org/devlog/2026/#2026-12-04",
-      "date": "2026-12-06"
-    },
-    {
       "url": "https://00f.net/2026/12/04/minisign2/",
       "date": "2026-12-07"
     },
@@ -1076,6 +1024,42 @@
     {
       "url": "https://www.nasa.gov/missions/mars-science-laboratory/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://eprint.iacr.org/2026/3595",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/opendatalab/MinerU",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/pascalorg/editor",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+      "date": "2026-12-28"
     }
   ]
 }

@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Mon 14 Dec 2026](digests/2026-12-14.md) — A Lean proof of the Riemann hypothesis survives an independent replay
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — ECDLP goes subexponential on paper; MediaTek routers hand out WPA3 without the password
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — GitLab ships a hidden agent instruction block on every instance; GPT-6.3 Astra lands
 - [Fri 11 Dec 2026](digests/2026-12-11.md) — orjson has unpatched RCE bugs and no maintainer; 1.1.1.1 leaves Belgium on 2 January
