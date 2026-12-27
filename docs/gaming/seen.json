@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.gov.uk/government/news/government-steps-up-industry-pressure-on-loot-box-protections",
-      "date": "2026-12-06"
-    },
-    {
-      "url": "https://www.sec.gov/Archives/edgar/data/1828016/000182801626000059/pltk-20261202.htm",
-      "date": "2026-12-06"
-    },
-    {
       "url": "https://blog.twitch.tv/en/2026/12/03/a-new-chapter-at-twitch/",
       "date": "2026-12-07"
     },
@@ -543,6 +523,26 @@
     {
       "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://steamcommunity.com/games/3932890/announcements/detail/759583093144161402",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://steamcommunity.com/games/553850/announcements/detail/435323919973484530",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://store.steampowered.com/app/2694490/",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://ttabvue.uspto.gov/ttabvue/v?pno=91299368&pty=OPP",
+      "date": "2026-12-28"
     }
   ]
 }
