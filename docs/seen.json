@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://00f.net/2026/12/04/minisign2/",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://edc.intel.com/content/www/us/en/design/products/platforms/details/raptor-lake-s/13th-generation-core-processor-specification-update/errata-details/",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/Niko1221/Strata",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/jundot/omlx",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/skyhook-io/radar",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/tailscale/tailcat",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.nature.com/articles/s41586-026-11329-2",
-      "date": "2026-12-07"
-    },
-    {
       "url": "https://cohere.com/blog/transcribe-2",
       "date": "2026-12-08"
     },
@@ -1072,6 +1020,54 @@
     {
       "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
       "date": "2026-12-28"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41338",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://doi.org/10.1063/5.0345833",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/NVIDIA/warp",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/google/skills",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/pydantic/monty",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/stablyai/orca",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://www.openssh.com/releasenotes.html",
+      "date": "2026-12-29"
     }
   ]
 }

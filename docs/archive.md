@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Tue 15 Dec 2026](digests/2026-12-15.md) — Dropbear leaks SSH keys through signing timing; HCP Terraform dark for five days
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — A Lean proof of the Riemann hypothesis survives an independent replay
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — ECDLP goes subexponential on paper; MediaTek routers hand out WPA3 without the password
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — GitLab ships a hidden agent instruction block on every instance; GPT-6.3 Astra lands
