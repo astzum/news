@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Tue 15 Dec 2026](digests/2026-12-15.md) — Mateta double sends Man United 19th; Vasseur quits Ferrari; Wembanyama 46
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — Arsenal go six clear; Jackson hat-trick in a 0–6 rout sets up Villa's trip to Chelsea
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — Chelsea twice lead at City and draw 3–3, two VAR calls deciding it; Emegha limps off
 - [Sat 12 Dec 2026](digests/2026-12-12.md) — Alonso talks to Palmer and Rogers; nine English clubs, no European wins; V8s back
