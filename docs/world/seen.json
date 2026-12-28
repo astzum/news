@@ -1,38 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.sbs.com.au/news/article/one-year-on-australias-social-media-ban-faces-its-biggest-test/pblq7fjdv",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.sbs.com.au/news/article/us-admiral-warns-of-new-era-of-space-warfare-after-china-tests-satellite-weapon/rqxb616wf",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.smh.com.au/national/nsw/dismiss-it-at-our-own-peril-alarming-plunge-in-sydney-s-fertility-rates-20261207-p61k4r.html",
-      "date": "2026-12-07"
-    },
-    {
       "url": "https://www.abc.net.au/news/2026-12-08/nsw-pilot-mental-health-workers-triple-zero-crisis-calls/107470682",
       "date": "2026-12-08"
     },
@@ -703,6 +671,38 @@
     {
       "url": "https://www.smh.com.au/national/nsw/the-new-metro-station-built-in-a-paddock-with-few-passengers-forecast-20261228-p61es1.html",
       "date": "2026-12-28"
+    },
+    {
+      "url": "https://transportnsw.info/events/2026/12/sydney-new-years-eve-2026",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://www.smh.com.au/national/nsw/sydney-cancer-crisis-patients-forced-to-wait-months-20261229-p61ovt.html",
+      "date": "2026-12-29"
     }
   ]
 }
