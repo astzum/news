@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Wed 16 Dec 2026](digests/2026-12-16.md) — Hull gift-wrapped into the top six; Lambiase to McLaren; Coward 44 beats Curry 40
 - [Tue 15 Dec 2026](digests/2026-12-15.md) — Mateta double sends Man United 19th; Vasseur quits Ferrari; Wembanyama 46
 - [Mon 14 Dec 2026](digests/2026-12-14.md) — Arsenal go six clear; Jackson hat-trick in a 0–6 rout sets up Villa's trip to Chelsea
 - [Sun 13 Dec 2026](digests/2026-12-13.md) — Chelsea twice lead at City and draw 3–3, two VAR calls deciding it; Emegha limps off
