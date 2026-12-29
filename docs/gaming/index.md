@@ -6,6 +6,7 @@ title: "Gaming"
 
 Releases, reviews and the industry — short on purpose. Newest first.
 
+- [Wed 30 Dec 2026](digests/2026-12-30.md) — Emergency physicians want GTA 6's hospitals off limits; two AI review-bombs bite
 - [Tue 29 Dec 2026](digests/2026-12-29.md) — Sony's AI-training clause is older than the outrage, and SNK is hiring 200
 - [Mon 28 Dec 2026](digests/2026-12-28.md) — Tarkov's new season shuts the Flea Market, and Sony settles with Naughty Cat
 - [Sun 27 Dec 2026](digests/2026-12-27.md) — Roblox settles with Texas for $75m, and Japan bought 47 disc-drive PS5s at Christmas
@@ -19,6 +20,5 @@ Releases, reviews and the industry — short on purpose. Newest first.
 - [Sat 19 Dec 2026](digests/2026-12-19.md) — Paradox mandates genAI use, and Sony says 100m PS5s means no rush to the PS6
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — GTA 6 powers a record US November, and the EU opens state aid to games
 - [Thu 17 Dec 2026](digests/2026-12-17.md) — EA is folded into Savvy Entertainment, and Squadron 42 finally has a date
-- [Wed 16 Dec 2026](digests/2026-12-16.md) — Roblox forces ads into free games, and nWay closes after 15 years
 
-[Archive →](archive.md) · 52 older
+[Archive →](archive.md) · 53 older
