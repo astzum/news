@@ -1,38 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://www.abc.net.au/news/2026-12-08/nsw-pilot-mental-health-workers-triple-zero-crisis-calls/107470682",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.abc.net.au/news/2026-12-08/zelenskyy-warns-uk-russian-threat/107472668",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.sbs.com.au/news/article/sharp-rise-in-jobless-predicted-in-grim-economic-update/4x99vsn3d",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.smh.com.au/national/nsw/nsw-resident-to-be-quarantined-after-possibly-contracting-ebola-while-in-congo-20261207-p61k9o.html",
-      "date": "2026-12-08"
-    },
-    {
       "url": "https://www.abc.net.au/news/2026-12-09/nsw-corruption-reports-reach-30-year-high-icac-election-betting/107476318",
       "date": "2026-12-09"
     },
@@ -703,6 +671,38 @@
     {
       "url": "https://www.smh.com.au/national/nsw/sydney-cancer-crisis-patients-forced-to-wait-months-20261229-p61ovt.html",
       "date": "2026-12-29"
+    },
+    {
+      "url": "https://news.cityofsydney.nsw.gov.au/articles/whats-going-on-with-share-bikes-in-sydney",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://www.smh.com.au/national/nsw/it-s-rattled-me-why-the-laws-don-t-do-enough-to-protect-people-like-joanne-from-attacks-at-work-20261230-p61khr.html",
+      "date": "2026-12-30"
     }
   ]
 }
