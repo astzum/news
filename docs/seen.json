@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://cohere.com/blog/transcribe-2",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://doi.org/10.1016/j.xcrm.2026.103186",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://github.com/Helldez/BigMoeOnEdge",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://github.com/NdoleStudio/httpsms",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://github.com/jesdga95/basalt",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://github.com/kunkundi/crossdesk",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://github.com/torvalds/linux/commit/13781efe819fdb9a5f5b786f7711214566dde6f0",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://github.com/zzet/gortex",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://gitlab.com/qemu-project/qemu/-/commit/d16faf691ce428691e691dd700be0bb1f8980b17",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://hex.pm/blog/security-incident-follow-up",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "date": "2026-12-08"
-    },
-    {
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "date": "2026-12-09"
     },
@@ -1068,6 +1016,58 @@
     {
       "url": "https://www.openssh.com/releasenotes.html",
       "date": "2026-12-29"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41561-026-02153-4",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/NVIDIA/cuda-rust",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/openhackai/OpenHack",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/qarmin/czkawka",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/simeronAI/marlin",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/thisnick/agent-wechat",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "date": "2026-12-30"
     }
   ]
 }
