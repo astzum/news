@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Thu 31 Dec 2026](digests/2026-12-31.md) — Chelsea hand an 18-year-old his debut at Ipswich; Leeds thrash Hull to go fourth
 - [Wed 30 Dec 2026](digests/2026-12-30.md) — Warriors trade Draymond Green for Anthony Davis; Celtics win 12th straight
 - [Tue 29 Dec 2026](digests/2026-12-29.md) — Arsenal held at Palace, lead cut to four; Curry's knee; Chiefs stop the 49ers
 - [Mon 28 Dec 2026](digests/2026-12-28.md) — João Pedro hat-trick then a knee scare, City go second, Flagg's 41 and 15
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Sun 20 Dec 2026](digests/2026-12-20.md) — Chelsea's women go seven clear; Haaland's double cuts Arsenal's lead to three
 - [Sat 19 Dec 2026](digests/2026-12-19.md) — Chelsea fans score the owners 1.91/5; Everton reach the League Cup semis to face City
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — João Pedro back in Chelsea training; Liverpool and bottom-placed Palace reach the League Cup semis
-- [Thu 17 Dec 2026](digests/2026-12-17.md) — City put five past Bradford and keep a back door into Europe; Newcastle want a new ground
 
-[Archive →](archive.md) · 52 older
+[Archive →](archive.md) · 53 older
