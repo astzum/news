@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Thu 31 Dec 2026](digests/2026-12-31.md) — Doubt over the intelligence behind the Cuba strike; a Ukraine truce starts this morning.
 - [Wed 30 Dec 2026](digests/2026-12-30.md) — UN Security Council splits over the US strike on Cuba; 1,400 prisoners go home.
 - [Tue 29 Dec 2026](digests/2026-12-29.md) — US bombs Havana and Cuba cuts ties; Serbia's student movement wins the presidency.
 - [Mon 28 Dec 2026](digests/2026-12-28.md) — Israel escalates in Lebanon, Sudan names Ethiopia an aggressor, Hasina returns to Bangladesh.
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Sun 20 Dec 2026](digests/2026-12-20.md) — Japan's defence overhaul, Russian drones in Romanian waters, UNIFIL's exit set
 - [Sat 19 Dec 2026](digests/2026-12-19.md) — ECB and BoJ raise rates, Bondi inquiry reports, German states weigh an AfD ban
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — Duterte ousted, EU-India trade deal signed, antisemitism royal commission reports
-- [Thu 17 Dec 2026](digests/2026-12-17.md) — Israeli fire kills UN peacekeepers; US-India trade deal; NSW Police pull services offline
 
-[Archive →](archive.md) · 53 older
+[Archive →](archive.md) · 54 older
