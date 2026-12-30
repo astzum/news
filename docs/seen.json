@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://github.com/GopeedLab/gopeed",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://github.com/Infisical/infisical",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://github.com/incoai/splash",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://github.com/jackwener/OpenCLI",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.truenas.com/blog/truenas-27-make-your-storage-do-more/",
-      "date": "2026-12-09"
-    },
-    {
       "url": "https://github.com/EpicGames/lore",
       "date": "2026-12-10"
     },
@@ -1068,6 +1016,46 @@
     {
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
       "date": "2026-12-30"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.42643",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/binwiederhier/ntfy/releases/tag/v2.41.0",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/cursor/plugins",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "date": "2026-12-31"
     }
   ]
 }

@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Thu 31 Dec 2026](digests/2026-12-31.md) — A 26-year-old glibc bug hands out root; Ladybird ships a Windows build
 - [Wed 30 Dec 2026](digests/2026-12-30.md) — Gemini 4 code stolen from a Google test lab; man-pages maintainer runs out of money
 - [Tue 29 Dec 2026](digests/2026-12-29.md) — OpenSSH's biggest release ever, Ansible Galaxy breached, a 4B model with a dial
 - [Mon 28 Dec 2026](digests/2026-12-28.md) — OpenAI's model claims BSD, Gemini gets cryptanalysis guardrails, HBM4E ships
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Sun 20 Dec 2026](digests/2026-12-20.md) — Anthropic caps Claude's AI research, Meta ships a 30B local agent, Git 3.0 looms
 - [Sat 19 Dec 2026](digests/2026-12-19.md) — Anthropic ships a verified systems language, a 9.6 Keycloak takeover, LTE on a $5 chip
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — A root bug in every Linux kernel since 2018, Mistral goes small, a −10°C superconductor
-- [Thu 17 Dec 2026](digests/2026-12-17.md) — Google gates a cyber model, Redis rotates its signing key, ATP's parts turn up on Bennu
 
-[Archive →](archive.md) · 85 older
+[Archive →](archive.md) · 86 older
