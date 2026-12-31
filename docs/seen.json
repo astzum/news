@@ -2,54 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://github.com/EpicGames/lore",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://github.com/croffasia/itsaplan",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://github.com/grapedjuice/ytm-rs",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://github.com/mksglu/context-mode",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/47150",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://neovim.io/news/release-0.13/",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://vgpu.io/blog/open-iov-vgsp/",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://weightspacelabs.ai/theta/",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.honeycomb.io/blog/incident-report-ingestion-outage",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-      "date": "2026-12-10"
-    },
-    {
       "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
       "date": "2026-12-11"
     },
@@ -1056,6 +1008,54 @@
     {
       "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
       "date": "2026-12-31"
+    },
+    {
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Silo-Server/silo-server",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/bex-co/bex",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/bpx03/QEngine",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://river.ai/river-1-base",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://www.servethehome.com/cable-matters-usb-c-to-10-gigabit-ethernet-adapter-review/",
+      "date": "2027-01-01"
     }
   ]
 }
