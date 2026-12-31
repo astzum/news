@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Fri 18 Dec 2026](digests/2026-12-18.md) — Duterte ousted, EU-India trade deal signed, antisemitism royal commission reports
 - [Thu 17 Dec 2026](digests/2026-12-17.md) — Israeli fire kills UN peacekeepers; US-India trade deal; NSW Police pull services offline
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — Largest Ukraine POW swap; Trump rejects global AI rules; housing sheds $500b
 - [Tue 15 Dec 2026](digests/2026-12-15.md) — Russia agrees holiday truces; Gansu quake kills 61; UK blames FSB for energy hack
