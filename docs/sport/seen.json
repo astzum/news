@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "url": "https://www.bbc.com/sport/football/articles/c6z0v0r9n5vko",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://www.bbc.com/sport/formula1/articles/c68082p21rzdo",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
-      "date": "2026-12-11"
-    },
-    {
       "url": "https://www.bbc.com/sport/football/live/c6pqrwpz9yvyt",
       "date": "2026-12-12"
     },
@@ -463,6 +443,22 @@
     {
       "url": "https://www.nufc.co.uk/en/news/nottingham-forest-h-report-26-27",
       "date": "2027-01-01"
+    },
+    {
+      "url": "https://www.espn.com/nba/recap?gameId=401910226",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.espn.com/nfl/recap?gameId=401873156",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+      "date": "2027-01-02"
     }
   ]
 }

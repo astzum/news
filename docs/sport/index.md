@@ -6,6 +6,7 @@ title: "Sport"
 
 Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest first.
 
+- [Sat 02 Jan 2027](digests/2027-01-02.md) — No football overnight: Bengals take the AFC North in OT, Spurs reach 30–6
 - [Fri 01 Jan 2027](digests/2027-01-01.md) — Caicedo's double wins it 4–0 at Ipswich; Arsenal start 2027 six points clear
 - [Thu 31 Dec 2026](digests/2026-12-31.md) — Chelsea hand an 18-year-old his debut at Ipswich; Leeds thrash Hull to go fourth
 - [Wed 30 Dec 2026](digests/2026-12-30.md) — Warriors trade Draymond Green for Anthony Davis; Celtics win 12th straight
@@ -19,6 +20,5 @@ Premier League, F1, NBA, NFL and the Tour — what happened overnight. Newest fi
 - [Tue 22 Dec 2026](digests/2026-12-22.md) — João Pedro back in the Chelsea squad for Villa; Boston make it nine straight
 - [Mon 21 Dec 2026](digests/2026-12-21.md) — Arsenal go six clear, United bottom at Christmas, and Ipswich sack Gary O'Neil
 - [Sun 20 Dec 2026](digests/2026-12-20.md) — Chelsea's women go seven clear; Haaland's double cuts Arsenal's lead to three
-- [Sat 19 Dec 2026](digests/2026-12-19.md) — Chelsea fans score the owners 1.91/5; Everton reach the League Cup semis to face City
 
-[Archive →](archive.md) · 54 older
+[Archive →](archive.md) · 55 older

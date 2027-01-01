@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Sat 19 Dec 2026](digests/2026-12-19.md) — Chelsea fans score the owners 1.91/5; Everton reach the League Cup semis to face City
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — João Pedro back in Chelsea training; Liverpool and bottom-placed Palace reach the League Cup semis
 - [Thu 17 Dec 2026](digests/2026-12-17.md) — City put five past Bradford and keep a back door into Europe; Newcastle want a new ground
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — Hull gift-wrapped into the top six; Lambiase to McLaren; Coward 44 beats Curry 40
