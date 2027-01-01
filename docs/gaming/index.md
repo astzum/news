@@ -6,6 +6,7 @@ title: "Gaming"
 
 Releases, reviews and the industry — short on purpose. Newest first.
 
+- [Sat 02 Jan 2027](digests/2027-01-02.md) — Skyblivion lands 20 March, Vavra goes solo with AI, Nagoshi breaks his silence
 - [Fri 01 Jan 2027](digests/2027-01-01.md) — Russia blacklists Metro's studio, Thick as Thieves goes MIT, Valve's 2026 charts
 - [Thu 31 Dec 2026](digests/2026-12-31.md) — Someone AI-cloned the Game UI Database; Meccha Chameleon ends 2026 at 22 million
 - [Wed 30 Dec 2026](digests/2026-12-30.md) — Emergency physicians want GTA 6's hospitals off limits; two AI review-bombs bite
@@ -19,6 +20,5 @@ Releases, reviews and the industry — short on purpose. Newest first.
 - [Tue 22 Dec 2026](digests/2026-12-22.md) — Console makers keep their tariff refunds, and Destiny: Rising gets an end date
 - [Mon 21 Dec 2026](digests/2026-12-21.md) — A tenth of Steam's 2026 playtime went to 2026 games, and Konami loses 2.24m records
 - [Sun 20 Dec 2026](digests/2026-12-20.md) — Valve blocks demo events, Halo gets a film, and Epic pulls Palworld after three days
-- [Sat 19 Dec 2026](digests/2026-12-19.md) — Paradox mandates genAI use, and Sony says 100m PS5s means no rush to the PS6
 
-[Archive →](archive.md) · 55 older
+[Archive →](archive.md) · 56 older
