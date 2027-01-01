@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Sat 19 Dec 2026](digests/2026-12-19.md) — ECB and BoJ raise rates, Bondi inquiry reports, German states weigh an AfD ban
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — Duterte ousted, EU-India trade deal signed, antisemitism royal commission reports
 - [Thu 17 Dec 2026](digests/2026-12-17.md) — Israeli fire kills UN peacekeepers; US-India trade deal; NSW Police pull services offline
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — Largest Ukraine POW swap; Trump rejects global AI rules; housing sheds $500b
