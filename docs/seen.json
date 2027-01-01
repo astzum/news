@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://github.com/GeorgeXie2333/usque-app",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://github.com/LootJunkieAzza/NVForever",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://github.com/astral-sh/ty",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://github.com/laravel/rust",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://github.com/thesysdev/openui",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://www.phoronix.com/review/amd-epyc-venice-1p",
-      "date": "2026-12-11"
-    },
-    {
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "date": "2026-12-12"
     },
@@ -1056,6 +1004,54 @@
     {
       "url": "https://www.servethehome.com/cable-matters-usb-c-to-10-gigabit-ethernet-adapter-review/",
       "date": "2027-01-01"
+    },
+    {
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50941",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50961",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://felix86.com/felix86-27-01/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/cloudflare/kitesurf",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/elFarto/nvidia-vaapi-driver/releases/tag/UD-v0.0.1.alpha",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/margbug01/OpenBar",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/neuphonic/neutts",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/superplanehq/superplane",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc10025.txt",
+      "date": "2027-01-02"
     }
   ]
 }

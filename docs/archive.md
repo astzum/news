@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Sat 19 Dec 2026](digests/2026-12-19.md) — Anthropic ships a verified systems language, a 9.6 Keycloak takeover, LTE on a $5 chip
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — A root bug in every Linux kernel since 2018, Mistral goes small, a −10°C superconductor
 - [Thu 17 Dec 2026](digests/2026-12-17.md) — Google gates a cyber model, Redis rotates its signing key, ATP's parts turn up on Bennu
 - [Wed 16 Dec 2026](digests/2026-12-16.md) — A model in the exploit loop makes an nginx heap overflow reliable; Go shuts the LLM tap
