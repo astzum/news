@@ -6,6 +6,7 @@ title: "Archive"
 
 ## December 2026
 
+- [Sun 20 Dec 2026](digests/2026-12-20.md) — Anthropic caps Claude's AI research, Meta ships a 30B local agent, Git 3.0 looms
 - [Sat 19 Dec 2026](digests/2026-12-19.md) — Anthropic ships a verified systems language, a 9.6 Keycloak takeover, LTE on a $5 chip
 - [Fri 18 Dec 2026](digests/2026-12-18.md) — A root bug in every Linux kernel since 2018, Mistral goes small, a −10°C superconductor
 - [Thu 17 Dec 2026](digests/2026-12-17.md) — Google gates a cyber model, Redis rotates its signing key, ATP's parts turn up on Bennu

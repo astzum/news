@@ -2,58 +2,6 @@
   "_comment": "Rolling ledger of stories already sent. Pruned to 21 days by the generator. Do not hand-edit unless you want something to reappear.",
   "entries": [
     {
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://doi.org/10.1038/s41586-026-11386-7",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://github.com/langbot-app/LangBot",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://github.com/noctalia-dev/umbriel",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://github.com/unslothai/unsloth",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://github.com/xtool-org/xtool",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://github.com/zed-industries/gpui",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/",
-      "date": "2026-12-12"
-    },
-    {
       "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
       "date": "2026-12-13"
     },
@@ -1052,6 +1000,54 @@
     {
       "url": "https://www.rfc-editor.org/rfc/rfc10025.txt",
       "date": "2027-01-02"
+    },
+    {
+      "url": "http://www.npc.gov.cn/flcaw/userIndex.html?lid=ff808181a22bcb4901a2c618964b5329",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://doi.org/10.1126/sciadv.aek1492",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://github.com/antithesishq/bombadil",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://github.com/netbirdio/netbird",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://github.com/rui314/mold/releases/tag/v3.2.0",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://github.com/seerr-team/seerr",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://github.com/zalify/offdesk",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://huggingface.co/pewdsiepie/Ajax-9B",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam",
+      "date": "2027-01-03"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2027/01/02/2",
+      "date": "2027-01-03"
     }
   ]
 }

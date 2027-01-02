@@ -6,6 +6,7 @@ title: "Daily Digest"
 
 AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 
+- [Sun 03 Jan 2027](digests/2027-01-03.md) — China's draft AI law, a Secure Boot bypass in shim, microbes that reset cell clocks
 - [Sat 02 Jan 2027](digests/2027-01-02.md) — 37signals leaks 75,868 accounts, Anthropic confirms Sift, Ollama drops system prompts
 - [Fri 01 Jan 2027](digests/2027-01-01.md) — NIST deprecates P-256 now, a 2.66T open-weight base model, AI desktop apps leaking files
 - [Thu 31 Dec 2026](digests/2026-12-31.md) — A 26-year-old glibc bug hands out root; Ladybird ships a Windows build
@@ -19,6 +20,5 @@ AI, dev, homelab, hardware, and science news — one page a day. Newest first.
 - [Wed 23 Dec 2026](digests/2026-12-23.md) — Starship fully recovered, OpenWrt patches a root hole, the ISS is down to one loop
 - [Tue 22 Dec 2026](digests/2026-12-22.md) — Opus 5.6 redirects risky prompts, OpenAI's agents held a wedding, skills.sh overrun
 - [Mon 21 Dec 2026](digests/2026-12-21.md) — Gemini streamed strangers' chat titles, Ruby 4.1 cuts RAM, air CO2 becomes plastic
-- [Sun 20 Dec 2026](digests/2026-12-20.md) — Anthropic caps Claude's AI research, Meta ships a 30B local agent, Git 3.0 looms
 
-[Archive →](archive.md) · 88 older
+[Archive →](archive.md) · 89 older
