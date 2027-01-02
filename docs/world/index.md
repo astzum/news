@@ -6,6 +6,7 @@ title: "World + Sydney"
 
 The world, then home — one page a day. Newest first.
 
+- [Sun 03 Jan 2027](digests/2027-01-03.md) — US-Israel strikes across Iran, Khamenei death claimed, Gulf hit, DR Congo ceasefire
 - [Sat 02 Jan 2027](digests/2027-01-02.md) — Canada car tariffs to 35%, Cuba drone intel, Lai answers Xi, Sydney e-bike injuries
 - [Fri 01 Jan 2027](digests/2027-01-01.md) — Kashmir avalanche, Trump weighs Iran strikes, UNIFIL quits Lebanon, Sydney tolls up
 - [Thu 31 Dec 2026](digests/2026-12-31.md) — Doubt over the intelligence behind the Cuba strike; a Ukraine truce starts this morning.
@@ -19,6 +20,5 @@ The world, then home — one page a day. Newest first.
 - [Wed 23 Dec 2026](digests/2026-12-23.md) — A caretaker UN chief, a Christmas Eve ceasefire in Ukraine, and El Niño at its peak.
 - [Tue 22 Dec 2026](digests/2026-12-22.md) — US House votes on chip export curbs, catastrophic fire danger in SA, 43 killed in Nyala
 - [Mon 21 Dec 2026](digests/2026-12-21.md) — Hezbollah fills central Beirut, Israel's protests turn violent, US defence bill fails
-- [Sun 20 Dec 2026](digests/2026-12-20.md) — Japan's defence overhaul, Russian drones in Romanian waters, UNIFIL's exit set
 
-[Archive →](archive.md) · 56 older
+[Archive →](archive.md) · 57 older
